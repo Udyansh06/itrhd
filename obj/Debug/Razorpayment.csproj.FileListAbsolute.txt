@@ -1,0 +1,11 @@
+C:\Users\IISINDIA\source\repos\Razorpayment\Razorpayment\bin\Razorpayment.dll.config
+C:\Users\IISINDIA\source\repos\Razorpayment\Razorpayment\bin\Razorpayment.dll
+C:\Users\IISINDIA\source\repos\Razorpayment\Razorpayment\bin\Razorpayment.pdb
+C:\Users\IISINDIA\source\repos\Razorpayment\Razorpayment\bin\Newtonsoft.Json.dll
+C:\Users\IISINDIA\source\repos\Razorpayment\Razorpayment\bin\Razorpay.dll
+C:\Users\IISINDIA\source\repos\Razorpayment\Razorpayment\bin\Newtonsoft.Json.xml
+C:\Users\IISINDIA\source\repos\Razorpayment\Razorpayment\obj\Debug\Razorpayment.csprojAssemblyReference.cache
+C:\Users\IISINDIA\source\repos\Razorpayment\Razorpayment\obj\Debug\Razorpayment.csproj.CoreCompileInputs.cache
+C:\Users\IISINDIA\source\repos\Razorpayment\Razorpayment\obj\Debug\Razorpayment.csproj.CopyComplete
+C:\Users\IISINDIA\source\repos\Razorpayment\Razorpayment\obj\Debug\Razorpayment.dll
+C:\Users\IISINDIA\source\repos\Razorpayment\Razorpayment\obj\Debug\Razorpayment.pdb

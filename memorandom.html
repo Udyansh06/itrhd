@@ -1,0 +1,1779 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Indian Trust for Rural Heritage and Development</title>
+<link href="style.css" rel="stylesheet" type="text/css" />
+    <!--[if gte IE 8]><link href="ie8.css" rel="stylesheet" type="text/css" /><![endif]-->
+    <link rel="stylesheet" href="lib/css/prettyPhoto.css" type="text/css" media="all" charset="utf-8" />
+<script src="lib/jquery-1.3.2.min.js" type="text/javascript"></script>
+<script src="lib/jquery.prettyPhoto.js" type="text/javascript" charset="utf-8"></script>
+    <script type="text/javascript" src="js/jquery-1.2.2.pack.js"></script>
+<script type="text/javascript" src="js/ddaccordion.js"></script>
+<script type="text/javascript" src="js/getVisaStatus.js"></script>
+<style type="text/css">
+
+.arrowlistmenu{
+width: 100%; /*width of accordion menu*/
+background:none;
+}
+
+.arrowlistmenu .menuheader{ /*CSS class for menu headers in general (expanding or not!)*/
+font-family:arial; 
+color:#676666;
+font-size:14px; 
+cursor: hand;
+cursor: pointer;
+}
+
+.arrowlistmenu .openheader{ /*CSS class to apply to expandable header when it's expanded*/
+/*background-image: url(dot.gif);*/
+color:#676666;
+font-weight: bold;
+}
+.arrowlistmenu ul{ /*CSS for UL of each sub menu*/
+list-style-type: circle;
+margin: 0;
+padding: 0;
+margin-bottom: 0px !important; /*bottom spacing between each UL and rest of content*/
+}
+
+.arrowlistmenu ul li{
+padding-bottom: 2px; /*bottom spacing between menu items*/
+font-family:arial;
+background-image:url('url(images/arrow1.gif');
+font-size:12px; 
+color:#272727;
+display: block;
+text-decoration: none;
+font-weight: none;
+border-bottom: 0px !important solid #dadada;
+margin-left:5px;
+padding-top:10px;
+line-height:20px;
+list-style:circle;
+}
+
+.arrowlistmenu ul li a{
+font-family:arial;
+background-image:url('url(images/spacer.gif');
+font-size:12px; 
+color:#cc0000;
+text-decoration: none;
+font-weight: none;
+border-bottom: 0px !important solid #dadada;
+list-style:circle;
+}
+
+.arrowlistmenu ul li a:visited{
+font-family:arial; 
+font-size:12px; 
+color:#cc0000;}
+
+.arrowlistmenu ul li a:hover{ /*hover state CSS*/
+font-family:arial; 
+font-size:12px; 
+color:#cc0000;
+text-decoration:underline;
+}
+
+ p.MsoNormal
+	{mso-style-parent:"";
+	margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:0in;
+	line-height:115%;
+	font-size:11.0pt;
+	font-family:"Calibri","sans-serif";
+	}
+</style>
+    <script>
+function fChangeSign(divId){
+	if(document.getElementById(divId).innerHTML.indexOf('icon-minus.gif') !=-1){
+	document.getElementById(divId).innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+	}
+	else{document.getElementById(divId).innerHTML = "<img src='images/icon-minus.gif' border='0'>";}
+
+if(divId=="plus1")
+{
+//document.getElementById("plus1").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus2").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus3").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus4").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus5").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus6").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus7").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus8").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus9").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus10").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus11").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+}
+if(divId=="plus2")
+{
+document.getElementById("plus1").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+//document.getElementById("plus2").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus3").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus4").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus5").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus6").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus7").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus8").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus9").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus10").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus11").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+}
+if(divId=="plus3")
+{
+document.getElementById("plus1").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus2").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+//document.getElementById("plus3").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus4").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus5").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus6").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus7").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus8").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus9").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus10").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus11").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+}
+if(divId=="plus4")
+{
+document.getElementById("plus1").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus2").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus3").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+//document.getElementById("plus4").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus5").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus6").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus7").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus8").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus9").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus10").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus11").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+}
+if(divId=="plus5")
+{
+document.getElementById("plus1").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus2").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus3").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus4").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+//document.getElementById("plus5").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus6").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus7").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus8").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus8").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus9").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus10").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus11").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+}
+if(divId=="plus6")
+{
+document.getElementById("plus1").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus2").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus3").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus4").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus5").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+//document.getElementById("plus6").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus7").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus8").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus9").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus10").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus11").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+}
+if(divId=="plus7")
+{
+document.getElementById("plus1").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus2").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus3").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus4").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus5").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus6").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+//document.getElementById("plus7").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus8").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus9").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus10").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus11").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+}
+if(divId=="plus8")
+{
+document.getElementById("plus1").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus2").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus3").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus4").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus5").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus6").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus7").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+//document.getElementById("plus8").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus9").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus10").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus11").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+}
+if(divId=="plus9")
+{
+document.getElementById("plus1").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus2").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus3").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus4").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus5").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus6").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus7").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus8").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+//document.getElementById("plus9").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus10").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus11").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+}
+if(divId=="plus10")
+{
+document.getElementById("plus1").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus2").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus3").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus4").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus5").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus6").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus7").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus8").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus9").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+//document.getElementById("plus10").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus11").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+}
+if(divId=="plus11")
+{
+document.getElementById("plus1").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus2").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus3").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus4").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus5").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus6").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus7").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus8").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus9").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+document.getElementById("plus10").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+//document.getElementById("plus11").innerHTML = "<img src='images/icon-plus.gif' border='0'>";
+}
+}
+
+
+
+</script>
+</head>
+
+<body>
+<div id="outter" class="bg-inner">
+<div id="main">
+
+<p><marquee behavior="scroll" direction="left" scrollamount="2" class="marquee">All donations to ITRHD  are Tax exempt u/s 80G of the Income Tax Act, 1961</marquee></p>
+
+<div style="position:absolute; margin:2px 0 0 85px;"><a href="whats-new.asp"><img src="images/wn.gif" border="0"></a>&nbsp;&nbsp;&nbsp;<a href="https://www.onlinesbi.com/prelogin/icollecthome.htm?corpID=359030" target="_blank"><img src="images/donate-now.gif" border="0"></a></div>
+<!--<div style="position:absolute; margin:3px 0 0 850px;"><a href="donations.asp"><img src="images/donate-now.gif" border="0"></a></div>-->
+<div id="top_nav_inner" style>
+	<a href="magazine.asp">Magazine</a> &nbsp;| &nbsp;<a href="annual-report.asp">Annual Report</a> &nbsp;| &nbsp;<a href="ebrochure.asp">E-Brochure</a> &nbsp;&nbsp;| &nbsp;&nbsp;<a href="photo-gallery.asp">Photo Gallery</a> &nbsp;&nbsp;| &nbsp;&nbsp;<a href="events.asp">News & Events</a>&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;<a href="media.asp">Media</a>&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;<a href="work-with-us.asp">Work With Us</a>&nbsp;&nbsp;| &nbsp;&nbsp;<a href="contactus.asp">Contact Us</a></div>
+<div id="heading">Indian Trust for Rural Heritage and Development (ITRHD)</div>
+<div id="heading1">Just as the universe is contained in the self, so is India contained in the villages<br><i style="font-size:13px;">- Mahatma Gandhi</i></div>
+<div id="menu">
+<div style="position:absolute; margin:-10px 0 0 85px;"><a href="http://itrhd.com/events.asp"><img border="0" src="images/upcoming.gif"></a></div>
+ <ul class="dropdown">
+       	  <li><a href="#">About RHD</a>
+        		<ul class="sub_menu" style="margin:0px 0 0 0px; width:150px;">
+        			 <li><a href="about-why-rhd.asp" class="font12">Why RHD</a></li>
+        			 <li><a href="about-potential.asp" class="font12">Potential</a></li>
+        			 <li><a href="about-objectives.asp" class="font12">Objectives</a></li>
+        			 <li><a href="about-structure.asp" class="font12">Structure</a></li>
+        		</ul>
+        	</li>
+        	<li><a href="#">People</a>
+        		<ul class="sub_menu" style="margin:0px 0 0 0px; width:200px;">
+        			 <li><a href="people-trustees.asp" class="font12">Trustees</a></li>
+        			 <li><a href="people-executive-committee.asp" class="font12">Executive Committee</a></li>
+        			 <li><a href="people-sub-committees.asp" class="font12">Sub Committees</a></li>
+        			 <li><a href="people-advisory-council.asp" class="font12">Advisory Council</a></li>
+        		</ul>
+        	</li>
+        	
+            <li><a href="harts.asp">HARTs</a></li>
+            
+        	<li><a href="#">Charter</a>
+        		<ul class="sub_menu" style="margin:0px 0 0 0px; width:280px;">
+        			<li><a href="charter-advisory-council-members.asp" class="font12">Charter for Advisory Council Members</a></li>
+        			<li><a href="charter-harts-charter.asp" class="font12">HARTs Charter</a></li>
+        		</ul>
+        	</li>
+        	
+        	<li><a href="#">Focus Areas</a>
+        		<ul class="sub_menu" style="margin:0px 0 0 0px; width:140px;">
+        			<li><a href="focus-areas-overview.asp" class="font12">Overview</a></li>
+        			 <li><a href="focus-areas-projects.asp" class="font12">Projects</a></li>
+        		</ul>
+        	</li>
+        	
+            <li><a href="https://www.onlinesbi.com/prelogin/icollecthome.htm?corpID=359030" target="_blank">Membership</a></li>
+            
+            <li><a href="appeal.asp" style="margin:0px; padding-right:0px; background:none;">Appeal</a></li>
+        </ul>
+</div>
+
+
+
+
+
+
+
+<div id="logo-main">
+<div id="shadow-top-main"></div>
+<div id="img-main"><img src="images/right-shadow.png" border="0" align="right" alt="" />
+  <div style="float:right">
+  <script type="text/javascript" src="swfobject.js"></script>
+ <div id="flashcontent">
+  <p align="center" class="text">You do not have flash player installed<font face="Arial" color="#000000">.<a href="http://www.adobe.com/go/getflashplayer" target="_blank"><font color="#D11027"><br>
+  Click Here</font>
+  </a> </font> to install latest Flash Player.</div>
+  <script type="text/javascript">
+var so = new SWFObject("flash/banner.swf", "mymovie", "771", "184", "7", "#000b27");
+so.write("flashcontent");</script>
+   </div>
+<img src="images/left-shadow.png" border="0" align="right" alt="" /><a href="index.asp"><img src="images/logo.jpg" border="0" align="right" alt="" /></a></div>
+<div id="shadow-btm"></div>
+</div>
+<div class="clear"></div>
+<div id="main-content-inner">
+<p class="title-top"><a href="index.asp">Home</a></p>
+<div class="main-text width769px">
+  <div class="main-text width494px-inner">
+  <p class="inner-heading">Memorandum of Associaiton</p>
+  <div class="arrowlistmenu">
+<table border="0" cellspacing="0" cellpadding="0" width="100%">
+<tr>
+	<td>
+	<table border="0" width="100%" cellspacing="0" cellpadding="0">
+		<tr>
+			<td>
+			<div class="menuheader expandable" onClick="javascript:fChangeSign('plus1');">
+				<table border="0" width="100%" cellspacing="0" cellpadding="0">
+					<tr>
+						<td>
+						<table border="0" width="100%" cellspacing="0" cellpadding="0">
+							<tr>
+								<td class="h10" width="20" valign="top">
+								<div id="plus1" align="left" style="margin-top:4px;">
+									<img src='images/icon-plus.gif' border='0' width='11' height='11'></div>
+								</td>
+								<td class="h10">Preamble</td>
+							</tr>
+						</table></td>
+					</tr>
+				</table></div>
+			<ul class="categoryitems">
+				<li>
+				<table border="0" width="100%" cellspacing="0" cellpadding="0" align="left">
+					<tr>
+						<td>
+						<table border="0" width="100%" cellspacing="0" cellpadding="0" align="left">
+							<tr>
+								<td><p>There is a growing realization throughout the world that heritage can play a powerful role in economic development, especially in rural areas and therefore its conservation and development and recognizing that it is a valuable asset can become a foundation for its sustainable overall growth.</p>
+<p>Many of the world's most developed nations are actively involved in preserving the remains of their rural heritage, and understand the strong linkage of heritage to development. In India, some government agencies and funding organisations have begun to understand the potential inherent in our extraordinarily rich and often still vibrantly alive rural traditions, and have recently initiated programs in specific areas. There are not, however, any means of coordinating these activities, encouraging broad-based participation and awareness, documenting rural heritage assets, disseminating information, or developing support for comprehensive programs. </p>
+<p>Considering the above, there is an urgent need to set up a Forum with the involvement and continued co-operation of everyone who not only possesses the requisite skills and expertise required for fulfilment of its objectives, but also has the willingness to contribute the time, efforts and money for the said purposes. </p>
+<p>Hence formation of this Indian Trust for Rural Heritage and Development (ITRHD).</p>
+</p></td>
+							</tr>
+							<tr>
+								<td class="bline1" height="1"></td>
+							</tr>
+						</table></td>
+					</tr>
+					<tr>
+						<td><br><hr></td>
+					</tr>
+					<tr>
+						<td class="bline1" height="1"></td>
+					</tr>
+				</table></li>
+			</ul></td>
+		</tr>
+		
+		<tr>
+	<td>
+	<table border="0" width="100%" cellspacing="0" cellpadding="0">
+		<tr>
+			<td>
+			<div class="menuheader expandable" onClick="javascript:fChangeSign('plus2');">
+				<table border="0" width="100%" cellspacing="0" cellpadding="0">
+					<tr>
+						<td>
+						<table border="0" width="100%" cellspacing="0" cellpadding="0">
+							<tr>
+								<td class="h10" width="20" valign="top">
+								<div id="plus2" align="left" style="margin-top:4px;">
+									<img src='images/icon-plus.gif' border='0' width='11' height='11'></div>
+								</td>
+								<td class="h10">MoA</td>
+							</tr>
+						</table></td>
+					</tr>
+				</table></div>
+			<ul class="categoryitems">
+				<li>
+				<table border="0" width="100%" cellspacing="0" cellpadding="0" align="left">
+					<tr>
+						<td class="text1">
+						<table border="0" width="100%" cellspacing="0" cellpadding="0" align="left">
+							<tr>
+								<td>
+                               <ol>
+                                <li>The name of the Society shall be the Indian Trust for Rural Heritage and Development, hereinafter referred to as the "Society".</li>
+
+<li>The Society shall be duly registered under the Societies Registration Act, 1860 and the Registered Office of the Society shall be situated in New Delhi or anywhere in the Union Territory of Delhi, as the Society may decide, and at present it is at C-56, Nizamuddin (East), New Delhi-110013.</li>
+
+<li>The objectives for which the Society is formed are:
+<ul>
+<li>Identifythose areas of tradition and heritage in rural and tribal India whose value in historical, cultural, spiritual or economic terms is intrinsic to the identity of the residents of those areas and whose preservation and conservation can play a substantial role in enhancing the quality of life.</li>
+
+<li>Identify and document the built, natural, living and intangible heritage assets throughout rural and tribal India, including those represented in urban areas, in a systematic manner, and to maintain a permanent record of all such documentation.</li>
+
+<li>Take steps for the preservation and conservation of heritage assets in rural areas, and of those assets in non-rural areas that represent linkage with rural origin, in full cooperation with local communities and stakeholders;</li>
+
+<li>Undertake programs of revival and enhancement of rural heritage assets in such a way so as to foster local economic development, provide improvement in civic and other infrastructure, encourage improvements in education, health care and gender equality and in general to promote the betterment of the lives of the residents of the concerned communities;</li>
+
+<li>Create and stimulate awareness amongst the general public of the richness, variety and importance of India's rural heritage, and of the importance of preserving and nurturing the built, natural, agricultural and intangible heritage of rural areas;
+
+<li>Design, facilitate and enable implementation of programs and initiatives for the enhancement of the rural economy and livelihoods, benefiting in particular the health and social well-being of rural women and children;</li>
+
+<li>Adopt, promote and facilitate the use of all current IT communications systems and technologies, to enable cost-effective and environmentally responsive means of communication for program management, outreach engagement and facilitation of rural communities and other potential participants in all Trust programs.  This is especially important in view of the dispersed nature of the participating communities;</li>
+
+<li> Take steps for the protection of endangered heritage buildings, monuments, sites, natural resources, and living traditions of rural and tribal India;</li>
+
+<li>Work in close coordination with NGOs, national and international organisations, and local, regional and national government bodies on all of the above areas;</li>
+
+<li>Work in close coordination with the tourism industry in relation to the development and enhancement of rural heritage tourism and its impact on the local community;</li>
+
+<li>Ensure the registration / protection of intellectual property rights of traditional knowledge systems in rural and tribal India;</li>
+
+<li>Provide advisory, intellectual, financial and technical assistance towards preservation of heritage resources and assets in rural and tribal areas and development of such assets to enhance the well being of the concerned communities;</li>
+
+<li>Create a forum for the exchange of ideas and achievement of objectives and to conduct continued research in furtherance of the objectives of the Society;</li>
+
+<li>Establish branches /chapters in rural areas throughout the country;</li>
+
+<li>Set up and maintain libraries, documentation centres, rural museums and similar information dissemination services;</li>
+
+<li>Undertake publication of required journals, newsletters, books and other materials in furtherance of the objectives of the Society; </li>
+
+<li>Maintain provisions for administration of the funds of the Society and use the same for attainment of the above objectives; and </li>
+
+<li>Undertake any other item for the attainment or fulfilment of the aforesaid objectives of the Society.</li>
+</ul></li>
+
+<li>All the funds/income of the Society shall be spent for attainment/fulfilment of the objectives of the Society and no portion of the income and property of the Society shall be paid or transferred directly or indirectly by way of dividend, bonus or otherwise howsoever by way of profit, to the persons who are or, at any time have been Trustees / Members of the Executive Committee of the Society or to any person claiming through them. However, nothing herein contained shall prevent the payment in good faith as honorarium/fee to any member thereof or any other person in return for any service rendered to the Society or for travelling allowance, halting or other similar charges or any amount spent forthe attainment of the objectives of the Society and / or for day-to-day affairs of the Society.</li>
+
+<li>The names, addresses, occupations and designations of the present Trustees to whom the Management of the Society is entrusted, as required under Section 2 of the Societies Registration Act, 1860, as applicable to the Union Territory of Delhi are as follows:</li>
+</ol><table border="0" cellspacing="0" cellpadding="0" class="table-format" width="680">
+		<tr class="table-head">
+			<td width="66">
+			Sl.
+			No.</td>
+			<td width="165">
+			Full name in block letters</td>
+			<td width="208">
+			Address</td>
+			<td width="241">
+			Occupation</td>
+		</tr>
+
+	<tr>
+		<td>1.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;</td>
+		<td>Pervez Ahmed&nbsp;
+		&nbsp;
+		&nbsp;
+		&nbsp;
+		&nbsp;
+		&nbsp;</td>
+		<td>Apartment No. 1, Hotel Aman, Lodhi Road, New Delhi-110003
+		Also at:
+		139 Golf Links
+		New Delhi 110003</td>
+		<td>CFO and Managing Director, Max Healthcare Institute Ltd.</td>
+	</tr>
+	<tr>
+		<td>2.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;</td>
+		<td>M.J. Akbar&nbsp;</td>
+		<td>C-56, Nizamuddin East, New Delhi 110013 Also 
+		at:
+		K-1553, PalamVihar
+		Gurgaon 122017</td>
+		<td>Editorial Director, India Today; Editor-in-Chief, The Sunday 
+		Guardian&nbsp;</td>
+	</tr>
+	<tr>
+		<td>3.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;</td>
+		<td>Naresh Arora&nbsp;</td>
+		<td>30, Nizamuddin East, New Delhi-110013Also 
+		at: 
+		K-156, Sarita Vihar,
+		New Delhi – 110076</td>
+		<td>Attorney, Head of Intellectual Property, Dutt Menon 
+		Dunmorrsett&nbsp;</td>
+	</tr>
+	<tr>
+		<td>4.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;</td>
+		<td>Shyam Benegal&nbsp;</td>
+		<td>103, Sangam, Peddar Road, Mumbai – 400026&nbsp;</td>
+		<td>Director, screenwriter, founder of alternate cinema in India; 
+		Member of Parliament (Rajya Sabha)</td>
+	</tr>
+	<tr>
+		<td>5.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;</td>
+		<td>IshwarDass&nbsp;</td>
+		<td>E-1/154, Arera Colony, Bhopal – 462016 (Madhya Pradesh)
+		&nbsp;</td>
+		<td>Convenor of INTACH Chapter of Madhya Pradesh; former Health 
+		Secretary, Madhya Pradesh.</td>
+	</tr>
+	<tr>
+		<td>6.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;</td>
+		<td>Michele Janezic</td>
+		<td>C-37, Anand Niketan, New Delhi 1100021</td>
+		<td>Managing Director, Michele Janezic Agency Pvt. Ltd.; 
+		consultant on Indo-French business cooperation.</td>
+	</tr>
+	<tr>
+		<td>7.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;</td>
+		<td>Ashwan Kapur&nbsp;</td>
+		<td>15, Ring Road, Lajpat Nagar – IV, New Delhi – 110024
+		&nbsp;</td>
+		<td>CEO, Uniproducts Ltd.; former Member Finance Committee and 
+		Governing Council, INTACH.</td>
+	</tr>
+	<tr>
+		<td>8.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;</td>
+		<td>P.R. ("Kaku") Khanna&nbsp;</td>
+		<td>70, Sunder Nagar, New Delhi – 110003</td>
+		<td>Eminent chartered accountant, former Chairman, Finance 
+		Committee, INTACH</td>
+	</tr>
+	<tr>
+		<td>9.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; &nbsp;</td>
+		<td>Louise Khurshid&nbsp;</td>
+		<td>4, Kushak Road, New Delhi – 110011&nbsp;</td>
+		<td>Chairperson, Dr. Zakir Hussain, Memorial Trust</td>
+	</tr>
+	<tr>
+		<td>10. &nbsp;</td>
+		<td>Maureen Liebl&nbsp;</td>
+		<td>C-56, Nizamuddin (East), New Delhi-110013&nbsp;</td>
+		<td>Consultant on cultural commerce projects, Mehrangarh Museum 
+		Trust, Jodhpur; former consultant to World Bank and UNDP on crafts 
+		issues in India and Bhutan.</td>
+	</tr>
+	<tr>
+		<td>11. &nbsp;</td>
+		<td>Harsh VardhanLodha</td>
+		<td>Esplanade Mansion, 14, Government Place (East), Kolkata – 
+		700069 (West Bengal)</td>
+		<td>Chairman, Universal Cables Ltd.</td>
+	</tr>
+	<tr>
+		<td>12. &nbsp;</td>
+		<td>A.G.K. Menon&nbsp;</td>
+		<td>N-84, Panchsheel Park, New Delhi-110017&nbsp;</td>
+		<td>Architect; Urban Planner; Convenor, Delhi Chapter, INTACH</td>
+	</tr>
+	<tr>
+		<td>13. &nbsp;</td>
+		<td>S.K. Misra&nbsp;</td>
+		<td>C-56, Nizamuddin East, New Delhi 110013</td>
+		<td>Emiritus Vice Chairman, INTO (International National Trusts 
+		Organisation)</td>
+	</tr>
+	<tr>
+		<td>14. &nbsp;</td>
+		<td>Yogendra Narain</td>
+		<td>House No. 7, Shivalik Houses, Sector 61, Noida 201301</td>
+		<td>Former Secretary-General Rajya Sabha; Former Secretary Culture 
+		and Chief Secretary U.P.; Former Member-Secretary, INTACH
+		&nbsp;</td>
+	</tr>
+	<tr>
+		<td>15. &nbsp;</td>
+		<td>Hasmukh Shah&nbsp;</td>
+		<td>10, Dhanushya Society, Sama Road, Baroda – 390008 (Gujarat)
+		&nbsp;</td>
+		<td>Long time close association with comprehensive rural and 
+		tribal development programmes and ecology through steering positions in 
+		BAIF, NID, IRMA, GEC, etc. A former civil servant and currently chairman 
+		/ director of several companies.</td>
+	</tr>
+	<tr>
+		<td>16. &nbsp;</td>
+		<td>Anita Singh&nbsp;</td>
+		<td>H-27, Jangpura, New Delhi-110014&nbsp;</td>
+		<td>Vice-Chairman, Punjabi Academy; Member, Governing Body of 
+		Alliance francaise; Member, Governing Council, INTACH.&nbsp;</td>
+	</tr>
+	<tr>
+		<td>17. &nbsp;</td>
+		<td>Gaj Singh&nbsp;</td>
+		<td>Royal Apartments, Umaid Bhawan Palace, Jodhpur – 342006 
+		(Rajasthan)&nbsp;</td>
+		<td>Founder and pioneer of heritage tourism movement in India; 
+		Chairman, Jal Bhagirathi Foundation; he has worked closely with Managing 
+		Trustee, Mehrangarh Museum Trust; recipient, Hadrian Award (World 
+		Monuments Fund).</td>
+	</tr>
+	<tr>
+		<td>18. &nbsp;</td>
+		<td>Jai Singh</td>
+		<td>Rambagh Palace,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+		Bhawani Singh Road,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+		Jaipur- 302005 (Rajasthan) </td>
+		<td>Hotelier; pioneer of heritage tourism in Rajasthan; Chairman, 
+		FICCI Rajasthan State Council.</td>
+	</tr>
+	<tr>
+		<td>19. &nbsp;</td>
+		<td>Malvinder Singh&nbsp;</td>
+		<td>Leela Bhawan Palace, Urban Estate, Phase I, Patiala 140401 
+		(Punjab)</td>
+		<td>Patron of sports, heritage, and ruraldevelopment. The concept 
+		for the ITRHD originated in discussions between Malvinder Singh and S.K. 
+		Misra.&nbsp; 
+		&nbsp;</td>
+	</tr>
+	<tr>
+		<td>20. &nbsp;</td>
+		<td>Rajendra Singh&nbsp;</td>
+		<td>34/46 Kiran Path, Mansarovar Jaipur 302020 (Rajasthan)</td>
+		<td>Founder Tarun Bhagat Sangh; well-known activist in rural 
+		natural resource management; Vice-Chairman, Jal Bhagirathi Foundation; 
+		Recipient, Magsaysay Award in 2001, for pioneering work in water 
+		conservation and management.&nbsp;</td>
+	</tr>
+	<tr>
+		<td>21. &nbsp;</td>
+		<td>LailaTyabji&nbsp;</td>
+		<td>Flat No. 3A, Tyabji House, 23, 1<sup>st</sup> Street, Shanti 
+		Niketan, New Delhi – 110021&nbsp;</td>
+		<td>Chairperson, Dastkar; Board of Directors, All India Artisans 
+		and Craftworkers Welfare Association.</td>
+	</tr>
+	<tr>
+		<td>22. &nbsp;</td>
+		<td>Francis Wacziarg&nbsp;</td>
+		<td>12, Jaipur Estate, Nizamuddin East, New Delhi-110013
+		&nbsp;</td>
+		<td>President, Alliance francaise; Trustee, India Foundation for 
+		the Arts; Co-Chairman, Neemrana Hotels; Founder, The Neemrana Music 
+		Foundation</td>
+	</tr>
+</table>
+<br />
+<p>We, the undersigned, are desirous of forming a Society namely,the Indian Trust for Rural Heritage and Developmentunder the Societies Registration Act, 1860, as applicable to the Union Territory of Delhi in pursuance of this Memorandum of Association of the Society:</p>
+
+<table border="0" cellspacing="0" cellpadding="0" class="table-format">
+		<tr class="table-head">
+			<td width="67">Sl.No.</td>
+			<td width="168">
+			<p><strong>Full name in block letters</strong></td>
+			<td width="211">
+			<p><strong>Address</strong></td>
+			<td width="235">
+			  <p><strong>Occupation</strong></td>
+			</tr>
+	<tr>
+		<td>1.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		&nbsp;</td>
+		<td>Pervez Ahmed&nbsp;
+		&nbsp;
+		&nbsp;</td>
+		<td>Apartment No. 1, Hotel Aman, Lodhi Road, New Delhi-110003
+		Also at:
+		139 Golf Links
+		New Delhi 110003
+		&nbsp;</td>
+		<td>CFO and Managing Director, Max Healthcare Institute Ltd</td>
+		</tr>
+	<tr>
+		<td>2.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		&nbsp;</td>
+		<td>M.J. Akbar&nbsp;</td>
+		<td>C-56, Nizamuddin East, New Delhi 110013Also 
+		at:
+		K-1553, PalamVihar
+		Gurgaon 122017</td>
+		<td>Editorial Director, India Today; Editor-in-Chief, The Sunday 
+		  Guardian&nbsp;</td>
+		</tr>
+	<tr>
+		<td>3.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		&nbsp;</td>
+		<td>Naresh Arora&nbsp;</td>
+		<td>30, NizamuddinEast, New Delhi-110013Also at 
+		K/156
+		Sarita Vihar
+		New Delhi-110013
+		&nbsp;</td>
+		<td>Attorney, Head of Intellectual Property, Dutt Menon 
+		  Dunmorrsett&nbsp;</td>
+		</tr>
+	<tr>
+		<td>4.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		&nbsp;</td>
+		<td>Ishwar Dass&nbsp;</td>
+		<td>E-1/154, Arera Colony, Bhopal – 462016 (Madhya Pradesh)
+		&nbsp;</td>
+		<td>Convenor of INTACH Chapter of Madhya Pradesh; former Health 
+		  Secretary, Madhya Pradesh.&nbsp;</td>
+		</tr>
+	<tr>
+		<td>5.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		&nbsp;</td>
+		<td>Ashwan Kapur&nbsp;</td>
+		<td>15, Ring Road, Lajpat Nagar – IV, New Delhi – 110024
+		&nbsp;</td>
+		<td>CEO, Uniproducts Ltd.; former Member Finance Committee and 
+		  Governing Council, INTACH.&nbsp;</td>
+		</tr>
+	<tr>
+		<td>6.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		&nbsp;</td>
+		<td>Louise Khurshid&nbsp;
+		&nbsp;</td>
+		<td>4, Kushak Road, New Delhi – 110011&nbsp;</td>
+		<td>Chairperson, Dr. Zakir Hussain, Memorial Trust</td>
+		</tr>
+	<tr>
+		<td>7.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		&nbsp;</td>
+		<td>Maureen Liebl&nbsp;</td>
+		<td>C-56, Nizamuddin (East), New Delhi-110013&nbsp;</td>
+		<td>Consultant on cultural commerce projects, Mehrangarh Museum 
+		  Trust, Jodhpur; former consultant to World Bank and UNDP on crafts 
+		  issues in India and Bhutan.&nbsp;</td>
+		</tr>
+	<tr>
+		<td>8.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		&nbsp;</td>
+		<td>S.K. Misra&nbsp;</td>
+		<td>C-56, Nizamuddin East, New Delhi 110013&nbsp;</td>
+		<td>Emiritus Vice Chairman, INTO (International National Trusts 
+		  Organisation)&nbsp;</td>
+		</tr>
+	<tr>
+		<td>9.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+		&nbsp;</td>
+		<td>Yogendra Narain&nbsp;</td>
+		<td>House No. 7, Shivalik Houses, Sector 61, Noida 201301</td>
+		<td>Former Secretary-General Rajya Sabha; Former Secretary Culture 
+		  and Chief Secretary U.P.; Former Member-Secretary, INTACH
+		  &nbsp;</td>
+		</tr>
+	<tr>
+		<td>10.
+		&nbsp;</td>
+		<td>Anita Singh&nbsp;</td>
+		<td>H-27, Jangpura, New Delhi-110014&nbsp;</td>
+		<td>Vice-Chairman, Punjabi Academy; Member, Governing Body of 
+		  Alliance francaise; Member, Governing Council, INTACH&nbsp;</td>
+		</tr>
+	<tr>
+		<td>11.
+		&nbsp;</td>
+		<td>Jai Singh&nbsp;</td>
+		<td>Rambagh Palace,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+		Bhawani Singh Road,&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 
+		Jaipur- 302005 (Rajasthan)&nbsp;</td>
+		<td>Hotelier; pioneer of heritage tourism in Rajasthan; Chairman, 
+		  FICCI Rajasthan State Council.&nbsp;</td>
+		</tr>
+	<tr>
+		<td>12.
+		&nbsp;</td>
+		<td>Malvinder Singh&nbsp;</td>
+		<td>Leela Bhawan Palace, Urban Estate, Phase I, Patiala 140401 
+		(Punjab)&nbsp;</td>
+		<td>Patron of sports, heritage, and rural development. The concept 
+		  for the ITRHD originated in discussions between Malvinder Singh and S.K. 
+		  Misra.&nbsp; 
+		  &nbsp;</td>
+		</tr>
+	<tr>
+		<td>13.
+		&nbsp;</td>
+		<td>Rajendra Singh&nbsp;</td>
+		<td>34/46 Kiran Path, Mansarovar Jaipur 302020 (Rajasthan)
+		&nbsp;</td>
+		<td>Founder Tarun Bhagat Sangh; well-known activist in rural 
+		  natural resource management; Vice-Chairman, Jal Bhagirathi Foundation; 
+		  Recipient, Magsaysay Award in 2001, for pioneering work in water 
+		  conservation and management</td>
+		</tr>
+	<tr>
+		<td>14.
+		&nbsp;</td>
+		<td>Laila Tyabji&nbsp;</td>
+		<td>Flat No. 3A, Tyabji House, 23, 1<sup>st</sup> Street, Shanti 
+		Niketan, New Delhi – 110021&nbsp;</td>
+		<td>Chairperson, Dastkar; Board of Directors, All India Artisans 
+		  and Craftworkers Welfare Association.</td>
+		</tr>
+</table>
+
+</td></tr>
+							<tr>
+								<td class="bline1" height="1"></td>
+							</tr>
+						</table></td>
+					</tr>
+					<tr>
+						<td><br><hr></td>
+					</tr>
+					<tr>
+						<td class="bline1" height="1"></td>
+					</tr>
+				</table></li>
+			</ul></td>
+		</tr>
+				</table></td>
+					</tr>
+				
+				</table></li>
+			</ul></td>
+		</tr>
+	</table></li>
+	</ul>
+	</td>
+		</tr>
+		
+		</table></td>
+</tr><tr><td>&nbsp;</td></tr>
+
+</table>
+
+ <p class="rules"><strong>Rules and Regulations</strong></p>
+ 
+<table border="0" cellspacing="0" cellpadding="0" width="100%" style="margin-top:-10px;">
+<tr>
+	<td>
+	<table border="0" width="720" cellspacing="0" cellpadding="0">
+		<tr>
+			<td>
+			<div class="menuheader expandable" onClick="javascript:fChangeSign('plus3');">
+				<table border="0" width="100%" cellspacing="0" cellpadding="0">
+					<tr>
+						<td>
+						<table border="0" width="100%" cellspacing="0" cellpadding="0">
+							<tr>
+								<td class="h10" width="20" valign="top">
+								<div id="plus3" align="left" style="margin-top:4px;">
+									<img src='images/icon-plus.gif' border='0' width='11' height='11'></div>
+								</td>
+								<td class="h10">Title & Definition</td>
+							</tr>
+						</table></td>
+					</tr>
+				</table></div>
+			<ul class="categoryitems">
+				<li>
+				<table border="0" width="100%" cellspacing="0" cellpadding="0" align="left">
+					<tr>
+						<td>
+						<table border="0" width="100%" cellspacing="0" cellpadding="0" align="left">
+							<tr>
+								<td><p><strong>TITLE</strong><br />
+	These Articles may be called the Rules and Regulations of the Indian Trust for Rural Heritage and Development.</p>
+<p><strong>DEFINITION</strong><br />
+	In these Rules and Regulations, unless the context otherwise requires, the following words shall have the meaning assigned to them namely:-</p>
+<ul>
+<li><strong>Affiliated Member:</strong> Any society /organisation of regional or world coverage pursuing objectives similar to those of the aforesaid Society and devoting all or part of its activities to one or more objectives of the Society.</li>
+
+<li><strong>Associate Life Member:</strong> Any person representing rural / tribal areas of the country and paying the requisite fee stipulated hereinafter.</li>
+<li>
+<ul>
+<li><strong>Corporate Member/Government member</strong><br />
+Any public,private, government corporation contributing Rs. 10 lakhs or more towards building up the corpus of the Society.</li>
+
+<li><strong>Associate Corporate Member</strong><br />
+Any Trade Federations, Industrial Confederations and such other umbrella bodies.</li>
+</ul>
+
+</li>
+
+<li><b>Donor Member:</b>Any public or private sector corporation or an individual contributing Rs. 1 lakh or more towards building up of the corpus of the Society.</li>
+
+<li><strong>Ex-officio Member:</strong> Any member to be appointed by the Trustees unanimously.</li>
+
+<li>The <strong>'Executive Committee'</strong> means the Executive Committee of the Society which shall carry out day-to-day affairs of the Society and be accountable to the Trustees.</li>
+
+<li><strong>Founder Member:</strong> Life Trustees of the Trust shall be Founder Members. </li>
+
+<li><strong>Institutional Member:</strong> Any academic or cultural body, including a University Department, or Registered Society engaged in academic, cultural or social work. </li>
+<li><strong>Life Member:</strong> Anyone paying the fee stipulated hereinafter.</li>
+
+<li><strong>'Member'</strong> means a member admitted as such under the rules.</li>
+
+<li><strong>'Member-Secretary' </strong>means the Member-Secretary of the Society.</li>
+
+<li><strong>'Prescribed'</strong>means prescribed by bye-laws made by the Trustees.</li>
+
+<li>he <strong>'Society'</strong> shall mean theIndian Trust for Rural Heritage and Development.</li>
+</ul>
+<p>Words imparting the singular number shall include the plural number and vice-versa and words imparting the masculine gender shall include the feminine and vice-versa.</p>
+</td>
+							</tr>
+							<tr>
+								<td class="bline1" height="1"></td>
+							</tr>
+						</table></td>
+					</tr>
+					<tr>
+						<td><br><hr></td>
+					</tr>
+					<tr>
+						<td class="bline1" height="1"></td>
+					</tr>
+				</table></li>
+			</ul></td>
+		</tr>
+		
+		<tr>
+	<td>&nbsp;</td>
+					</tr>    
+				</table></li>
+			</ul></td>
+		</tr>
+ 		</table></li>
+		</td>
+		</tr>
+		</table></td>
+</tr><tr><td>&nbsp;</td></tr>
+</table>
+
+
+
+<table border="0" cellspacing="0" cellpadding="0" width="720" >
+<tr>
+	<td>
+	<table border="0" width="720" cellspacing="0" cellpadding="0" style="margin-top:-30px;">
+		<tr>
+			<td>
+			<div class="menuheader expandable" onClick="javascript:fChangeSign('plus4');">
+				<table border="0" width="720" cellspacing="0" cellpadding="0">
+					<tr>
+						<td>
+						<table border="0" width="720" cellspacing="0" cellpadding="0">
+							<tr>
+								<td class="h10" width="20" valign="top">
+								<div id="plus4" align="left" style="margin-top:4px;">
+									<img src='images/icon-plus.gif' border='0' width='11' height='11'></div>
+								</td>
+								<td class="h10">Eligibility for Membership</td>
+							</tr>
+						</table></td>
+					</tr>
+				</table></div>
+			<ul class="categoryitems">
+				<li>
+				<table border="0" width="720" cellspacing="0" cellpadding="0" align="left">
+					<tr>
+						<td>
+						<table border="0" width="720" cellspacing="0" cellpadding="0" align="left">
+							<tr>
+								<td>
+                                <ul>
+                                <li>
+                                Eligibility for membership for each class mentioned below shall be determined by the Trustees and it shall be the sole discretion of the Trustees to accept or reject any application for membership of the Society.</li>
+
+<li>Fees and subscription payable by each class of Member shall be as follows:</li>
+</ul>
+<table width="700" border="0" cellspacing="0" cellpadding="0" class="table-format">
+  <tr class="table-head">
+    <td>Class of Members </td>
+    <td>Admission fee</td>
+    <td>&nbsp;</td>
+  </tr>
+  <tr>
+    <td>&nbsp;</td>
+    <td>Indian INR	</td>
+    <td>NRI /
+		Foreign 											origin
+										USD
+</td>
+  </tr>
+</table>
+<br />
+<table width="700" border="0" cellspacing="0" cellpadding="0" class="table-format">
+  <tr class="table-head">
+    <td width="386">Founder Trustee</td>
+    <td width="314"></td>
+  </tr>
+  <tr>
+    <td>Life Member Corporate10,00,000/-</td>
+    <td>100/-</td>
+  </tr>
+  <tr>
+    <td>Life Member Corporate10,00,000/-</td>
+    <td>25,000/-</td>
+  </tr>
+  <tr>
+    <td>Life Member Individual5,000/-</td>
+    <td>500/-</td>
+  </tr>
+  <tr>
+    <td>Associate Corporate 1,00,000/-</td>
+    <td>5,000/-</td>
+  </tr>
+  <tr>
+    <td>Associate Life Member</td>
+    <td>100/-</td>
+  </tr>
+  <tr>
+    <td>Institutional</td>
+    <td>25,000/-</td>
+  </tr>
+</table>
+<br />
+<ul  style="padding-right:20px;">
+<li>The Society shall keep a Roll of Members with details of name, age, address, occupation,interests etc. of the Members. Roll of Members shall be authenticated by the Member Secretary. Specimen signatures of the Members would be lifted from the application form and pasted in the Roll of Members.</li>
+
+<li>If a Member of the Society changes his address, he shall notify his new address to the Member Secretarywho shall thereupon enter the new address in the Roll of Members and in the application form.</li>
+
+<li>No person who is an undischarged insolvent or who has been convicted of any offence in connection with formation, promotion, management or conduct of the affairs of any Society or of a body corporate or of any offence involving moral turpitude shall be entitled to be a member of the Society or any other Committee within the Society.</li>
+
+<li>Where a person becomes a Member of the Societyby reason of the office or appointment he holds, the membership of the Society shall stand terminated when he ceases to hold that office or appointment.</li>
+
+<li>Should any ex-officiomember of the Society or any of its Committees by reason of the office or appointment he holds, be prevented from attending any meeting of the Society, he shall be at liberty to appoint or authorize a representative in writing to take his place at that meeting, and such a representative shall have all the rights and privileges of the Member of the Society for that meeting only.</li>
+
+<li>The Annual General Meeting of the Society shall be held once in a year. The quorum for the meeting shall be 50 Members. In the event of the quorum not being present within half an hour of the scheduled time, the meeting shall be adjourned for half an hour by theMember-Secretary.  In case the quorum is not present even after half an hour, the members present at the meeting shall be deemed to have the valid quorum.</li>
+</ul>
+
+
+</td>
+							</tr>
+							<tr>
+								<td class="bline1" height="1"></td>
+							</tr>
+						</table></td>
+					</tr>
+					<tr>
+						<td><br><hr></td>
+					</tr>
+					<tr>
+						<td class="bline1" height="1"></td>
+					</tr>
+				</table></li>
+			</ul></td>
+		</tr>
+		
+		<tr>
+	<td>&nbsp;</td>
+					</tr>    
+				</table></li>
+			</ul></td>
+		</tr>
+ 		</table></li>
+		</td>
+		</tr>
+		</table></td>
+</tr><tr><td>&nbsp;</td></tr>
+</table>
+
+
+
+<table border="0" cellspacing="0" cellpadding="0" width="720" >
+<tr>
+	<td>
+	<table border="0" width="720" cellspacing="0" cellpadding="0" style="margin-top:-30px;">
+		<tr>
+			<td>
+			<div class="menuheader expandable" onClick="javascript:fChangeSign('plus5');">
+				<table border="0" width="720" cellspacing="0" cellpadding="0">
+					<tr>
+						<td>
+						<table border="0" width="720" cellspacing="0" cellpadding="0">
+							<tr>
+								<td class="h10" width="20" valign="top">
+								<div id="plus5" align="left" style="margin-top:4px;">
+									<img src='images/icon-plus.gif' border='0' width='11' height='11'></div>
+								</td>
+								<td class="h10">Board of Trustees</td>
+							</tr>
+						</table></td>
+					</tr>
+				</table></div>
+			<ul class="categoryitems">
+				<li>
+				<table border="0" width="720" cellspacing="0" cellpadding="0" align="left">
+					<tr>
+						<td>
+						<table border="0" width="720" cellspacing="0" cellpadding="0" align="left">
+							<tr>
+								<td>
+                             <ul style="padding-right:20px;">
+                             <li>
+                             The election of the Trustees shall be as follows:
+
+<ul>
+<li>Life Member Corporate and Individual Life Members can elect one Trustee each every year,who shall hold office for a period of one (1) year.</li>
+
+<li>Life Trustees shall elect a Chairman from amongst themselves, to serve for a term of five (5) years.  However, since the Society is at a formative stage, Trustees may appoint/nominate any Trustee from amongst themselves who may act as Chairman till the elections are held.</li>
+
+
+<li>In addition to Life Trustees, two Trustees for a term of two (2) years each shall be nominated by the Chairman, and shall be eligible for re-nomination at the end of their term, for a maximum of three terms.  </li>
+
+<li>In the event of vacancy caused by death or resignation or otherwise of a Life Trustee, the remaining Trustees shall elect a successor Trustee.  </li>
+
+<li>The Trustees shall have the right to appoint ex-officio members to the Trust as and when appropriate. </li>
+</ul>
+
+</li>
+
+<li>The Trustees shall have the following powers:
+<ul>
+<li>all properties moveable, immovable or of any other kind shall remain vested in the name of the Society and the Trustees shall have all the powers for administration/management/disposal of the properties.</li>
+
+<li>to nominate 2 members as trustees of the Society each year who shall relinquish office after three years of such nomination / appointmentand also members  / office bearers of the Executive Committee.</li>
+
+<li>to acquire, purchase or otherwise own or take on lease, temporarily or permanently, any moveable or immovable property including cultural property necessary or convenient in furtherance of the objectives of the Society.</li>
+
+<li>to sell, mortgage, lease, exchange and otherwise transfer or dispose of all or any part of the property, moveable or immovable, in furtherance of the objectives of the Society.</li>
+
+<li>to approve financial plans / budgets for the year for the Executive Committee to follow.</li>
+
+<li>to advance monies with or without security on such terms as considered proper to any affiliated or similar body having objectives similar to that of the Society.</li>
+
+<li>o accept the management of any trust-fund, bequest or endowment with like or similar objectives or in which the Society may be interested.</li>
+
+<li>to remove / expel any member / office bearer of the Executive Committee, as provided in the bye-laws.</li>
+
+<li>to remove / expel any members of the Society based on the recommendation of the Executive Committee.</li>
+
+<li>to consider and either to accept or to decline any recommendation of the Executive Committee.</li>
+
+<li>to make decisions on all capital expenditure of the Society up to  a certain amount.</li>
+
+<li>to amend the rules and bye-laws of the Society.</li>
+
+
+<li>to make decisions on all expenditure falling outside the budgetfor the year next ensuing.</li>
+
+<li>to appoint representatives of the Society from foreign countries.</li>
+</ul>
+</li> 
+
+<li>The powers of Trustees can be exercised by all the Trustees jointly or by Committees of Trustees appointed by all the Trustees for this purpose. </li>
+
+<li>In the event of any difference of opinion amongst the Trustees on any matter, the decision shall be taken by a simple majority of the Trustees voting for the same.</li>
+
+</ul>
+
+</td>
+							</tr>
+							<tr>
+								<td class="bline1" height="1"></td>
+							</tr>
+						</table></td>
+					</tr>
+					<tr>
+						<td><br><hr></td>
+					</tr>
+					<tr>
+						<td class="bline1" height="1"></td>
+					</tr>
+				</table></li>
+			</ul></td>
+		</tr>
+		
+		<tr>
+	<td>&nbsp;</td>
+					</tr>    
+				</table></li>
+			</ul></td>
+		</tr>
+ 		</table></li>
+		</td>
+		</tr>
+		</table></td>
+</tr><tr><td>&nbsp;</td></tr>
+</table>
+
+
+<table border="0" cellspacing="0" cellpadding="0" width="720" >
+<tr>
+	<td>
+	<table border="0" width="720" cellspacing="0" cellpadding="0" style="margin-top:-30px;">
+		<tr>
+			<td>
+			<div class="menuheader expandable" onClick="javascript:fChangeSign('plus6');">
+				<table border="0" width="720" cellspacing="0" cellpadding="0">
+					<tr>
+						<td>
+						<table border="0" width="720" cellspacing="0" cellpadding="0">
+							<tr>
+								<td class="h10" width="20" valign="top">
+								<div id="plus6" align="left" style="margin-top:4px;">
+									<img src='images/icon-plus.gif' border='0' width='11' height='11'></div>
+								</td>
+								<td class="h10">Executive Committee</td>
+							</tr>
+						</table></td>
+					</tr>
+				</table></div>
+			<ul class="categoryitems">
+				<li>
+				<table border="0" width="720" cellspacing="0" cellpadding="0" align="left">
+					<tr>
+						<td>
+						<table border="0" width="720" cellspacing="0" cellpadding="0" align="left">
+							<tr>
+								<td>
+                             <ul style="padding-right:20px;">
+                             <li>
+                           The Society may have a patron to be appointed by the Trustees.</li>
+
+<li>The day-to-day affairs of the Society will be carried out by the ExecutiveCommittee constituted by the Trustees. </li>
+
+<li>The Executive Committee shall comprise of not less than 7 members and of not more than 12, as follows:
+<ul>
+<li>The Chairman of the Trustees shall serve as Chairman of the Executive Committee.</li>
+<li>Two members, in addition to the Chairman, shall be appointed by the Trustees from amongst the Trustees.</li>
+<li>One member shall be elected by Life Members, (Corporate and Individual) who join after the initial three year period.</li>
+<li>One member shall be elected by donor members.</li>
+<li>The remainder shall be appointed by the Trustees, from backgrounds commensurate with the objectives of the Society.</li>
+<li>At all times, the Executive Committee shall include one member with expertise in legal affairs and another in financial affairs.  </li>
+<li>Members of the Executive Committee shall serve for a term of three years.</li>
+<li>The Trustees shall nominate new members to the Executive Committee.</li>
+</ul>
+</li>
+<li>Since the Society is at the formative stage, the first Executive Committee members shall be nominatedby the Trustees for a period of three years andif considered necessary and expedient,the Trustees shall review the position and if required, amend the bye-laws of the Society to incorporate the necessary provisions and procedures for holding elections for all or some of the members of the Executive Committee, and also the list of members who would be entitled to vote. </li>
+
+<li>The ExecutiveCommittee shall meet at least once every quarter, the quorum for the meeting being one half of the total strength of the Executive Committee. The meetings would be convened by the Member-Secretary.</li>
+
+<li>Any casual vacancy in the ExecutiveCommittee, arising from death, resignation, removal or otherwise may be filled by the Trustees and the member so nominated shall hold office for the unexpired portion of the term of the office of the member causing the vacancy.</li>
+
+<li>The ExecutiveCommittee shall function notwithstanding any vacancy therein and notwithstanding any defect in its constitution and no act or proceeding of the Executive Committee shall be invalid by reason only because of the existence of the vacancy amongst its members or any defect in its constitution. </li>
+
+<li>The Chairman of the Executive Committee may appoint any such other office bearers as he may consider necessary and expedient for the fulfilment of the objectives of the Society with the approval of the Trustees.</li>
+</ul>
+
+</td>
+							</tr>
+							<tr>
+								<td class="bline1" height="1"></td>
+							</tr>
+						</table></td>
+					</tr>
+					<tr>
+						<td><br><hr></td>
+					</tr>
+					<tr>
+						<td class="bline1" height="1"></td>
+					</tr>
+				</table></li>
+			</ul></td>
+		</tr>
+		
+		<tr>
+	<td>&nbsp;</td>
+					</tr>    
+				</table></li>
+			</ul></td>
+		</tr>
+ 		</table></li>
+		</td>
+		</tr>
+		</table></td>
+</tr><tr><td>&nbsp;</td></tr>
+</table>
+
+ 
+ 
+ 
+<table border="0" cellspacing="0" cellpadding="0" width="720" >
+<tr>
+	<td>
+	<table border="0" width="720" cellspacing="0" cellpadding="0" style="margin-top:-30px;">
+		<tr>
+			<td>
+			<div class="menuheader expandable" onClick="javascript:fChangeSign('plus7');">
+				<table border="0" width="720" cellspacing="0" cellpadding="0">
+					<tr>
+						<td>
+						<table border="0" width="720" cellspacing="0" cellpadding="0">
+							<tr>
+								<td class="h10" width="20" valign="top">
+								<div id="plus7" align="left" style="margin-top:4px;">
+									<img src='images/icon-plus.gif' border='0' width='11' height='11'></div>
+								</td>
+								<td class="h10">Powers And Functions</td>
+							</tr>
+						</table></td>
+					</tr>
+				</table></div>
+			<ul class="categoryitems">
+				<li>
+				<table border="0" width="720" cellspacing="0" cellpadding="0" align="left">
+					<tr>
+						<td>
+						<table border="0" width="720" cellspacing="0" cellpadding="0" align="left">
+							<tr>
+								<td>
+                             <ul style="padding-right:20px;">
+                             <li>
+                           The rights, powers and functions of the Executive Committee shall be as follows:
+<ul>
+<li>The day-to-day business and affairs of the Society shall be carried on and managed by the Executive Committee headed by its Chairman and it shall exercise all such powers and authority of the Society as are specifically and expressly provided in these Rules and Regulations.</li>
+
+<li>To issue appeals and applications for money and funds in furtherance of the said objectives of the Society, and to accept both from Government and non-Government Agencies, Indian and Foreign, Grants, Gifts, Donations, Benefactions, Bequests, and Funds-in-Trust, Subscriptions of Cash and Securities and of any property moveable or immovable to be utilised for the purpose of the Society and in the name of the Society.</li>
+
+<li>To invest and deal with funds and money of the Society in accordance with the provisions of the Income Tax Act, 1961 and as approved by Trustees from time to time.</li>
+
+<li>To undertake and accept the management of any assets, properties, bequests, endowments or trust-funds.</li>
+
+<li>To construct, maintain, alter, extend, improve, develop or repair any immovable property belonging to or held by the Society or to expend such amounts as may be deemed necessary for the conservation and preservation of natural resources and properties as may be deemed necessary.</li>
+
+<li>To recommend to the Trustees any amendment to the rules and bye-laws for the conduct of the affairs of the Society.</li>
+
+<li>To appoint Committees and Sub-Committees as deemed fit to carry out the objectives of the Society. The Society shall in turn have the right to set guidelines for the proper functioning of the Committees and Sub-Committees.</li>
+
+<li>To delegate any or all of its powers to any of the Committees and Sub-Committeesconstituted by it.</li>
+
+<li>To pay out of the funds belonging to the Society or out of any particular part of such funds the expenses incurred by the Society from time to time including all expenses incidental to the formation of the Society and management and administration of any of the foregoing objectives, including all rents, rates, taxes, outgoings and salaries, related allowances, including fringe benefits of the employees.</li>
+
+<li>To establish appropriate funds for the benefit of the employees of the Society, including their families and dependents.</li>
+
+<li>To raise funds for the Society by way of gifts, donations or otherwise.</li>
+
+<li>To set up centres in India or elsewhere as and when deemed necessary for the furtherance of the objectives of the Society with prior approval of the Trustees.</li>
+
+<li>To raise loans.</li>
+
+<li>To receive monies, securities, instruments and/or any other moveable property including cultural remains and other property of scientific value for the conservation of natural resources for and on behalf of the Society from India or abroad in the name of the Society.</li>
+
+<li>To enter into agreements for and on behalf of the Society.</li>
+
+<li>To sue and defend all legal proceedings for and on behalf of the Society.</li>
+
+<li>To grant receipts, to sign and execute instruments and to endorse or discount cheques or other negotiable instruments through its accredited agents.</li>
+
+<li>To make, sign and execute all such documents and instruments as may be necessary or proper for carrying on the management of the property or affairs of the Society.</li>
+
+<li>To make suitable grants of money or extend other technical assistance to voluntary organisations or societies for the preservation of cultural property  or the prosecution of any research or investigation or study in a subject in which the Society is interested or for the conservation of natural resources or for scientific resources.</li>
+
+<li>To grant fellowships, scholarships or other monetary assistance, on such terms and conditions as it may prescribe to such persons as it may select for carrying out any research or investigation or study in which the Society may be interested.</li>
+
+<li>To prescribe the powers, functions and duties of the technical, administrative and executive staff.</li>
+
+<li>To perform all such acts and do all such things as may be necessary for the proper management of the properties and affairs of the Society.</li>
+
+<li>To recommend an auditor or auditors for auditing the accounts of the Society and to report thereon to the Trustees.</li>
+
+<li>To prepare and execute plans and programmes for the furtherance of the objectives of the Society.</li>
+
+<li>To correspond with professional organisations, both international and national and to cooperate with them in matters relating to the work of the Society.</li>
+
+<li>To nominate delegates to represent the Society at conferences in such manner as it may deem fit from time to time.</li>
+
+<li>To publish and/or to finance the publication of studies, books, periodicals, reports, newsletters or other literature as also preparation of films and related materials, etc., and to sell or arrange for the sale of them, as it may deem fit, from time to time.</li>
+
+<li>To arrange for the documentation of materials relating to cultural property.</li>
+
+<li>To set up and maintain a library or libraries.</li>
+
+<li>To consider the Budget Estimates in respect of the financial year next ensuing and to recommend the same to theTrustees for consideration and approval.</li>
+
+<li>To preparethe Annual Report and Annual Statement of Accounts and recommend the same to the Trustees for their approval.</li>
+
+<li>To perform all such other duties and exercise all such powers as may be necessary for the carrying on of the affairs of the Society.</li>
+</ul>
+
+
+</li>
+</ul>
+<p>The Chairman of the Executive Committee shall be the Chief Executive of the Trust and shall exercise all powers as may be delegated / authorised by the Board of Trustees.  The Chairman of the Executive Committee shall hold the right to sign all papers/documents for and on behalf of the Society and also to affix the common seal of the Society. The Chairman shall also be entitled to delegate any/all such powers vested in him to any other member of the Executive Committee including the Member-Secretary as he may consider proper and expedient.</p>
+
+
+</td>
+							</tr>
+							<tr>
+								<td class="bline1" height="1"></td>
+							</tr>
+						</table></td>
+					</tr>
+					<tr>
+						<td><br><hr></td>
+					</tr>
+					<tr>
+						<td class="bline1" height="1"></td>
+					</tr>
+				</table></li>
+			</ul></td>
+		</tr>
+		
+		<tr>
+	<td>&nbsp;</td>
+					</tr>    
+				</table></li>
+			</ul></td>
+		</tr>
+ 		</table></li>
+		</td>
+		</tr>
+		</table></td>
+</tr><tr><td>&nbsp;</td></tr>
+</table>
+ 
+ 
+ <table border="0" cellspacing="0" cellpadding="0" width="720" >
+<tr>
+	<td>
+	<table border="0" width="720" cellspacing="0" cellpadding="0" style="margin-top:-30px;">
+		<tr>
+			<td>
+			<div class="menuheader expandable" onClick="javascript:fChangeSign('plus8');">
+				<table border="0" width="720" cellspacing="0" cellpadding="0">
+					<tr>
+						<td>
+						<table border="0" width="720" cellspacing="0" cellpadding="0">
+							<tr>
+								<td class="h10" width="20" valign="top">
+								<div id="plus8" align="left" style="margin-top:4px;">
+									<img src='images/icon-plus.gif' border='0' width='11' height='11'></div>
+								</td>
+								<td class="h10">Meetings</td>
+							</tr>
+						</table></td>
+					</tr>
+				</table></div>
+			<ul class="categoryitems">
+				<li>
+				<table border="0" width="720" cellspacing="0" cellpadding="0" align="left">
+					<tr>
+						<td>
+						<table border="0" width="720" cellspacing="0" cellpadding="0" align="left">
+							<tr>
+								<td>
+                             <ul style="padding-right:20px;">
+                             <li>
+                             All meetings of the Trustees and the Executive Committee shall be held in New Delhi unless otherwise indicated by the Chairman.</li>
+
+<li>The Annual Meetings of the Trusteesshall be convened by the Member Secretary of the Society provided that special meetings of the Trustees shall be convened on requisition in writing by 1/4th of the number of members on the Roll.</li>
+
+<li>There shall be four (4) weeks' notice for the meetings of the Trustees and seven (7) days for meetings of the Executive Committee. For special meetings, however, the period of notice shall be seven (7) days for the Trustees and four (4) days for the Executive Committee.</li>
+
+<li>The Annual Meeting of Trustees shall be preceded by the Annual General Meeting of the Society.  The agenda for the Annual Meeting of the Trustees shall be proposed by the Executive Committee and shall consist of budget estimates in respect of the financial year next ensuing, the annual report, the annual statement of accounts, the action plan for the next year and any other item/s required to be approved by the Trustees.  The Trustees may consider and approve / decline any item of the agenda with/without necessary modifications. </li>
+
+<li>Any urgent business which may be necessary for the Board of Trustees ExecutiveCommittee to perform may be carried out by circulation of papers. Any matter so circulated and approved by the majority of the members by affixing their signatures thereto shall be effective and binding.</li>
+
+<li>Every member of the Society shall have one vote and in case of equality of votes, the Chairman shall have a casting vote.</li>
+
+
+</ul>
+</td>
+							</tr>
+							<tr>
+								<td class="bline1" height="1"></td>
+							</tr>
+						</table></td>
+					</tr>
+					<tr>
+						<td><br><hr></td>
+					</tr>
+					<tr>
+						<td class="bline1" height="1"></td>
+					</tr>
+				</table></li>
+			</ul></td>
+		</tr>
+		
+		<tr>
+	<td>&nbsp;</td>
+					</tr>    
+				</table></li>
+			</ul></td>
+		</tr>
+ 		</table></li>
+		</td>
+		</tr>
+		</table></td>
+</tr><tr><td>&nbsp;</td></tr>
+</table>
+
+
+
+
+<table border="0" cellspacing="0" cellpadding="0" width="720" >
+<tr>
+	<td>
+	<table border="0" width="720" cellspacing="0" cellpadding="0" style="margin-top:-30px;">
+		<tr>
+			<td>
+			<div class="menuheader expandable" onClick="javascript:fChangeSign('plus9');">
+				<table border="0" width="720" cellspacing="0" cellpadding="0">
+					<tr>
+						<td>
+						<table border="0" width="720" cellspacing="0" cellpadding="0">
+							<tr>
+								<td class="h10" width="20" valign="top">
+								<div id="plus9" align="left" style="margin-top:4px;">
+									<img src='images/icon-plus.gif' border='0' width='11' height='11'></div>
+								</td>
+								<td class="h10">General</td>
+							</tr>
+						</table></td>
+					</tr>
+				</table></div>
+			<ul class="categoryitems">
+				<li>
+				<table border="0" width="720" cellspacing="0" cellpadding="0" align="left">
+					<tr>
+						<td>
+						<table border="0" width="720" cellspacing="0" cellpadding="0" align="left">
+							<tr>
+								<td>
+                             <ul style="padding-right:20px;">
+                             <li>
+                             The Headquarters of the Society shall be Delhi or New Delhi.</li>
+
+<li>The Society shall have its own funds and all the receipts of the Society through grants, donations, subscriptions and fees, as well as income from investments, publications and other sourcesshall be carried to the fund and all payments by the Society shall be made therefrom.</li>
+
+<li>All Bank Accounts of the Society shall be in the nameofIndian Trust for Rural Heritage and Development. All receipts of the Society shall be paid into the accounts of the Society and shall not be withdrawn except in such manner and under the signature of such persons as the Trustees mayauthorize.</li>
+
+<li>The accounts of the Society shall be audited by the Auditors appointed for the purpose by the Trustees.</li>
+
+<li>Members can seek donations on behalf of the Society by DD or Cheque drawn in favour of the Society in accordance with the approved policy.</li>
+
+<li>No Member shall use the name of the Society for soliciting any facilities for individual benefit. 
+<ul>
+<li>There shall be a Logo of the Societydesigned and commensurate with the objectives of the Society. The Executive Committee shall be empowered to finalize such logo which shall be finalized within four (4) weeks of constitution of the Executive Committee.</li>
+
+<li>he Logo will only be used on the stationery of the Society as also on the letterheads of the Member-Secretary,and for any other purpose specifically authorised by the Executive Committee.</li>
+
+<li>No outside agency will use the Logo on its stationery or otherwise without prior formal permission of the Executive Committee.</li>
+</ul>
+</li>
+
+</ul>
+</td>
+							</tr>
+							<tr>
+								<td class="bline1" height="1"></td>
+							</tr>
+						</table></td>
+					</tr>
+					<tr>
+						<td><br><hr></td>
+					</tr>
+					<tr>
+						<td class="bline1" height="1"></td>
+					</tr>
+				</table></li>
+			</ul></td>
+		</tr>
+		
+		<tr>
+	<td>&nbsp;</td>
+					</tr>    
+				</table></li>
+			</ul></td>
+		</tr>
+ 		</table></li>
+		</td>
+		</tr>
+		</table></td>
+</tr><tr><td>&nbsp;</td></tr>
+</table>
+ 
+ 
+ 
+ <table border="0" cellspacing="0" cellpadding="0" width="720" >
+<tr>
+	<td>
+	<table border="0" width="720" cellspacing="0" cellpadding="0" style="margin-top:-30px;">
+		<tr>
+			<td>
+			<div class="menuheader expandable" onClick="javascript:fChangeSign('plus10');">
+				<table border="0" width="720" cellspacing="0" cellpadding="0">
+					<tr>
+						<td>
+						<table border="0" width="720" cellspacing="0" cellpadding="0">
+							<tr>
+								<td class="h10" width="20" valign="top">
+								<div id="plus10" align="left" style="margin-top:4px;">
+									<img src='images/icon-plus.gif' border='0' width='11' height='11'></div>
+								</td>
+								<td class="h10">Removal / Expulsion of Members</td>
+							</tr>
+						</table></td>
+					</tr>
+				</table></div>
+			<ul class="categoryitems">
+				<li>
+				<table border="0" width="720" cellspacing="0" cellpadding="0" align="left">
+					<tr>
+						<td>
+						<table border="0" width="720" cellspacing="0" cellpadding="0" align="left">
+							<tr>
+								<td>
+                             <ul style="padding-right:20px;">
+                             <li>
+                             Any Member who has committed a breach of any of the Rules or bye-laws of the Society or who has refused or neglected to abide by any of such Rules or bye-laws or who has committed any act which in the opinion of the Executive Committee may  or is likely to bring discredit  to the Society may be removed from the membership of the Society by a resolution of three – fourth (3/4th) of the Trustees present at a special meeting thereof convened for the purpose after (at least) twenty one (21) days' notice.</li>
+
+<li>If any member is unable to discharge or persistently fails in discharging his duties, or is unable to	meet his financial obligations; or generally acts in a manner contrary to public interest or the interests of the members of the Society, he 	shall be liable to be removed from the membership of the Society.</li>
+
+<li>Any member who is judged as an un-discharged insolvent or who has been convicted of any offence in connection with formation, promotion, management or conduct of the affairs of any Society or of a body corporate or of any offence involving moral turpitude shall be removed from the membership of the Society.</li>
+
+<li>Any member may be removed if he / she is, or at any time has been found to be of questionable integrity; of unsound mind and stands so declared by a competent court.</li>
+
+<li>In the interest of natural justice, the concerned member shall be given a show cause notice by the Trustees and, based on the concerned member's reply to the show cause notice, the Trustees shall give a hearing to the concerned member.</li>
+
+
+</ul>
+</td>
+							</tr>
+							<tr>
+								<td class="bline1" height="1"></td>
+							</tr>
+						</table></td>
+					</tr>
+					<tr>
+						<td><br><hr></td>
+					</tr>
+					<tr>
+						<td class="bline1" height="1"></td>
+					</tr>
+				</table></li>
+			</ul></td>
+		</tr>
+		
+		<tr>
+	<td>&nbsp;</td>
+					</tr>    
+				</table></li>
+			</ul></td>
+		</tr>
+ 		</table></li>
+		</td>
+		</tr>
+		</table></td>
+</tr><tr><td>&nbsp;</td></tr>
+</table>
+
+
+
+<table border="0" cellspacing="0" cellpadding="0" width="720" >
+<tr>
+	<td>
+	<table border="0" width="720" cellspacing="0" cellpadding="0" style="margin-top:-30px;">
+		<tr>
+			<td>
+			<div class="menuheader expandable" onClick="javascript:fChangeSign('plus11');">
+				<table border="0" width="720" cellspacing="0" cellpadding="0">
+					<tr>
+						<td>
+						<table border="0" width="720" cellspacing="0" cellpadding="0">
+							<tr>
+								<td class="h10" width="20" valign="top">
+								<div id="plus11" align="left" style="margin-top:4px;">
+									<img src='images/icon-plus.gif' border='0' width='11' height='11'></div>
+								</td>
+								<td class="h10">Miscellaneous</td>
+							</tr>
+						</table></td>
+					</tr>
+				</table></div>
+			<ul class="categoryitems">
+				<li>
+				<table border="0" width="720" cellspacing="0" cellpadding="0" align="left">
+					<tr>
+						<td>
+						<table border="0" width="720" cellspacing="0" cellpadding="0" align="left">
+							<tr>
+								<td>
+                             <ul style="padding-right:20px;">
+                             <li>
+                             No benefactions shall be accepted by the Society which, in its opinion,involve conditions or obligations opposed to the spirit and objectives of the Society.</li>
+
+<li>The Rules of the Society shall not be altered except by a resolution passed by a two-third majority of the Trusteespresent at a meeting convened for the purpose.</li>
+
+<li>If, upon the dissolution of the Society, there shall remain after the satisfaction of its debts and liabilities any property, whatsoever, the same shall not be paid to or distributed among the members of the Society, but shall be given to organisations with comparable purposes according to the decision of the Executive Committee or in default thereof, that of a competent Court.</li>
+
+<li>Once in every year a list of the Office Bearers and Members of the Executive Committee shall be filed with the Registrar of Societies, Delhi as required under Section 4 of the Societies Registration Act, 1860 as applicable to the Union Territory of Delhi.</li>
+
+<li>The Society shall sue or shall be sued in the name of the Member-Secretary, as per the provisions laid down under Section 6 of the Societies Regulation Act, 1860, as applicable to the Union Territory of Delhi.</li>
+
+<li>The amendments, if any in respect of purposes (aims and objectives) or change of name in the Memorandum shall be made under Section 12 and 12 (A) of the Societies Registration Act, 1860, as applicable to the Union Territory of Delhi.</li>
+
+<li>If the Society needs to be dissolved, it shall be dissolved as per provisions laid down under Section 13 and 14 of the Societies Registration Act, 1860, as applicable to the Union Territory of Delhi.</li>
+
+
+
+</ul>
+</td>
+							</tr>
+							<tr>
+								<td class="bline1" height="1"></td>
+							</tr>
+						</table></td>
+					</tr>
+					<tr>
+						<td><br><hr></td>
+					</tr>
+					<tr>
+						<td class="bline1" height="1"></td>
+					</tr>
+				</table></li>
+			</ul></td>
+		</tr>
+		
+		<tr>
+	<td>&nbsp;</td>
+					</tr>    
+				</table></li>
+			</ul></td>
+		</tr>
+ 		</table></li>
+		</td>
+		</tr>
+		</table></td>
+</tr><tr><td>&nbsp;</td></tr>
+</table>
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <script src="js/js-collapse.js"></script>
+</div>
+
+</div>
+</div>
+<div class="clear"></div>
+</div>
+<div id="btm-nav"><p>&copy; Copyright 2011, all rights reserved with <b>Indian Trust for Rural Heritage 
+and Development</b><br />
+site by: <a target="_blank" href="http://www.csipl.net">Cross Section</a><p></div>
+
+
+</div>
+</div>
+
+<script type="text/javascript">
+  var _gaq = _gaq || [];
+
+  _gaq.push(['_setAccount', 'UA-27543590-1']);
+
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+
+  })();
+</script>
+</body>
+</html>

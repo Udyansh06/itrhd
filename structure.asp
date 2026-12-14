@@ -1,0 +1,82 @@
+<!-- #include file="data.asp" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Structure &#8212; ITRHD</title>
+<meta name="description" content="The potential of rural heritage for economic development in India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;family=Source+Serif+4:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/itrhd-ui.css">
+</head>
+<body>
+
+<!-- #include file="ui-header.asp" -->
+
+<header class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="index.asp">Home</a>
+      <span>About ITRHD</span>
+      <span aria-current="page">Structure</span>
+    </nav>
+    <h1 class="page-title reveal is-visible">Structure</h1>
+  </div>
+</header>
+
+<main id="main" class="page-body">
+  <div class="wrap">
+    <div class="carousel reveal" id="carousel">
+      <img src="img/rhd-image1.jpg" alt="ITRHD rural heritage photo 1" class="is-active">
+      <img src="img/rhd-image2.jpg" alt="ITRHD rural heritage photo 2" loading="lazy">
+      <img src="img/rhd-image3.jpg" alt="ITRHD rural heritage photo 3" loading="lazy">
+      <img src="img/rhd-image4.jpg" alt="ITRHD rural heritage photo 4" loading="lazy">
+      <img src="img/rhd-image5.jpg" alt="ITRHD rural heritage photo 5" loading="lazy">
+      <img src="img/rhd-image6.jpg" alt="ITRHD rural heritage photo 6" loading="lazy">
+      <button type="button" class="carousel__btn carousel__btn--prev" data-step="-1" aria-label="Previous image">&#8249;</button>
+      <button type="button" class="carousel__btn carousel__btn--next" data-step="1" aria-label="Next image">&#8250;</button>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="org">
+      <div class="org__row">
+        <div class="org__node org__node--chair reveal" style="--d:0s"><span>Chairman</span></div>
+      </div>
+      <div class="org__row">
+        <div class="org__node org__node--vice reveal" style="--d:0.08s"><span>Vice-Chairman</span></div>
+      </div>
+      <div class="org__row">
+        <a class="org__node  reveal" style="--d:0.16s" href="trustees.asp"><span>Trustees</span></a>
+        <a class="org__node  reveal" style="--d:0.22s" href="executive.asp"><span>Executive Committee</span></a>
+      </div>
+      <div class="org__row">
+        <div class="org__node  reveal" style="--d:0.28s"><span>Member Secretary</span><strong>Archana Capoor</strong></div>
+        <div class="org__node  reveal" style="--d:0.34s"><span>Director Rural Development</span><strong>Sangya Chaudhary</strong></div>
+        <div class="org__node  reveal" style="--d:0.4s"><span>Financial Advisor</span><strong>Rajendra Sharma</strong></div>
+      </div>
+      <div class="org__row">
+        <a class="org__node  reveal" style="--d:0.46s" href="sub-committee.asp"><span>Sub-Committees</span></a>
+        <a class="org__node  reveal" style="--d:0.52s" href="advisory-council.asp"><span>Advisory Council</span></a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<!-- #include file="ui-footer.asp" -->
+<script>
+(function(){
+  var c=document.getElementById('carousel'), s=c.querySelectorAll('img'), i=0, t;
+  var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function go(n){s[i].classList.remove('is-active'); i=(n+s.length)%s.length; s[i].classList.add('is-active');}
+  function stop(){clearInterval(t);}
+  function play(){stop(); if(!still) t=setInterval(function(){go(i+1);},5000);}
+  c.addEventListener('click',function(e){var b=e.target.closest('[data-step]'); if(b) go(i+Number(b.getAttribute('data-step')));});
+  c.addEventListener('mouseenter',stop); c.addEventListener('mouseleave',play);
+  c.addEventListener('focusin',stop); c.addEventListener('focusout',play);
+  play();
+})();
+</script>
+</body>
+</html>

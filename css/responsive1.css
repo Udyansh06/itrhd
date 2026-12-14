@@ -1,0 +1,97 @@
+@media only screen and (max-width: 1366px) {}
+@media only screen and (max-width: 1200px) {
+	.logo img {height: auto;max-width: 100%;}
+	.banner {height: 155px !important;width: 87%;}
+	.banner .owl-stage-outer {height: 155px !important;}	
+	.whatsnew {width: 47%;}
+	.whatsnew a {font-size: 12px;}
+	.donate-now a {padding: 5px 6px;font-size: 12px;}
+	.upcoming a {font-size: 12px;}
+	.main-links ul li a {font-size: 13px;}
+	.top-menu ul li a {margin: 0 5px;}
+	.main-heading p {margin-bottom:0px;}
+}
+@media only screen and (max-width: 1023px) {
+	.top-menu {position: fixed;display:table;background: rgb(1, 148, 202);height: 100vh;z-index: 14;top: 0px;padding-top: 10px;width: 230px;left: -245px;}
+	.top-menu ul li {display: block;border-bottom: 1px solid rgba(255, 255, 255, 0.37);}
+	.top-menu ul li a {color: #fff;font-size: 18px;padding: 3px 10px;line-height: 35px;margin: 0;padding-left: 25px;}
+	.top-menu ul li a:hover {border-bottom:none;color:#efefef;}
+	.top-menu ul li a i {display:inline-block;margin-right:10px;margin-bottom: 0px;}
+	
+	.main-links ul li a {color:#fff;}
+	.main-links ul li {display:block;border-bottom: 1px solid rgba(255, 255, 255, 0.37);}
+	.main-links {position: fixed;display:table;background:rgb(116, 166, 105);height: 100vh;z-index: 16;top: 0px;padding-top: 10px;width: 230px;left: -245px;}
+	.main-links ul span {display:none;}
+	.sub-menu {position: relative;width: 90%;}
+	.sub-menu ul li a {color:#9c665a;padding: 0px 15px;}
+	.but-top-menu {display: block;top: 105px;right: 0;}
+	.but-main-links {display:block;top: -2px;right: 50px;}
+	.mainmenu {margin: 10px 0;}
+	.main-heading h1 {margin-top:0;margin-bottom: 0px;}
+}
+@media only screen and (max-width: 991px) {
+	.but-main-links {top: -30px;}
+	.donate-now {width:100%;}
+	.whatsnew {width:100%;}
+	.banner {height: 118px !important;}
+	.banner .owl-stage-outer {height: 118px !important;}
+	.banner-video {width:50%;}
+	.banner-video iframe {height: 200px !important;}
+	.content1, .content2 {border-right:none;}
+	
+	.whatsnew {margin-right:10px;}
+	.whatsnew a {width: auto;}
+	}
+@media only screen and (max-width: 767px) {	
+	.donate-now {width: 48%;float: left;}
+	.whatsnew {width: 48%;float: left;}
+	.itrhd-logo img {width: 100px;display: block;position: relative;margin: auto;}		
+	.but-top-menu img {width: 32px;}	
+	.banner {height: 162px !important;width: 69%;}
+	.banner .owl-stage-outer {width:100%;height: 162px !important;}
+	.main-heading h1 {margin-top:0;margin-bottom: 0px;}
+	.logo {width: 15%;}
+	.banner-video iframe {height: 162px !important;}	
+	.content1, .content2 {border-right:none;}
+	.content1 h2, .content2 h2, .content3 h2 {padding-right:0;}
+	.donation-notice {width:100%;}
+	}
+@media only screen and (max-width: 720px) {	
+	.banner {width: 83%;}
+	.banner-video, .banner-video iframe {width:100%;margin-left:0;}
+}
+@media only screen and (max-width: 480px) {
+	.donate-container span {display:none;}
+	.benificiary span {display:none;}
+	.responsive-mobile {display:block;}
+	.responsive-pc {display:none;}
+	.itrhd-logo {float: left;margin-right: 10px;z-index:1;}
+	.itrhd-logo img {width: 100px !important;display: block;margin: auto;}	
+	.top-button {margin-top:10px;text-align: left;width: 70%;float: left;}
+	.main-heading h1 {line-height: 30px;font-size: 19px;width: 100%;}
+	.main-heading p {margin-top:35px;}
+	.main-heading p:last-child {margin-top:0;}
+	/*.top-button .blue {float:left;}
+	.top-button .blink {float:right;}*/
+	.main-heading {padding-left:0;}
+	.but-main-links {position: relative;top: auto;padding: 3px 15px;width: 100%;text-align: center;margin: 15px 0;right: auto;}
+	.upcoming a {font-size: 15px;}
+	.upcoming {width: 100%;text-align: center;}
+	.blue {margin-right:10px;}
+	.blue a {margin-right:0;text-align: left;}
+	.banner .owl-stage-outer {   height: 100px !important;}
+	.banner { height: 86px !important;}
+	.owl-controls {display:none;}
+	.logo {width: 100%;margin-bottom: 10px;}
+	.logo iframe {height: 250px;float: left;width: 100%;margin-bottom:20px;}
+	.logo img {width: 102px;display:block;margin:0 auto;}	
+	.banner .owl-stage-outer {width: 100% !important;}
+	.banner { width:100%}
+	.but-top-menu {display:block;left: 0;position:absolute;top: 0px;}
+	.but-top-menu img {width:32px !important;}
+	.blue {margin-bottom:10px;}
+	.site-by {text-align:center;}
+	.copyright {text-align:center;}
+	.main-links {position: relative;display: none;background: rgb(116, 166, 105);height: auto;z-index: 11;top: 0px;padding-top: 10px;width: 100%;left:0;margin-top:-18px;border-radius: 5px;}
+}
+@media only screen and (max-width: 353px) {.main-heading p {margin-top:5px;}}
