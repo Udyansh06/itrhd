@@ -1,87 +1,103 @@
-﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
+﻿<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-<title>Indian Trust for Rural Heritage and Development (ITRHD)</title>
-<link rel="stylesheet" type="text/css" href="css/font-awesome.min.css"/>
-<link rel="stylesheet" type="text/css" href="css/owl.carousel.css"/>
-<link rel="stylesheet" type="text/css" href="css/jquery-ui.css"/>
-<link rel="stylesheet" type="text/css" href="css/bootstrap.css"/>
-<link rel="stylesheet" type="text/css" href="style.css"/>
-<link rel="stylesheet" type="text/css" href="css/responsive.css"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Online Donation Now &#8212; ITRHD</title>
+<meta name="description" content="Make an online donation to the Indian Trust for Rural Heritage and Development (ITRHD).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;family=Source+Serif+4:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/itrhd-ui.css">
+<style>
+  .paynow { max-width: 620px; }
+  .paynow__captcha {
+    display: block;
+    height: 40px;
+    width: auto;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 4px;
+    background: #fff;
+  }
+  .paynow__captcha-input { max-width: 140px; }
+</style>
 </head>
 <body>
-<div class="overlay-menu1"></div>
-<div class="overlay-menu2"></div>
-<div class="full-wraper">
-<!--#include file="inc-header.asp"--> 
-<!--Banner-->
-<div class="container">
-  <div class="page-header">
-    <nav class="breadcrumb"> <a class="breadcrumb-item" href="/">Home</a><span class="breadcrumb-item active">Online Donation Now</span></nav>
+
+<!-- #include file="ui-header.asp" -->
+
+<header class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="index.asp">Home</a>
+      <span aria-current="page">Online Donation Now</span>
+    </nav>
+    <h1 class="page-title reveal is-visible">Online Donation Now</h1>
   </div>
-  <div class="row">
-    <h1 class="page-heading">Online Donation Now</h1>
-    <div class="col-lg-12">
-      <div class="col-lg-12 address">
-        
-        <h2>Pay Now</h2>
-        <form name="formp" action="donations-next.asp" method="post" onsubmit="return validate()">
-          <div class="form-group">
-            <label for="exampleInputEmail1">Name*</label>
-            <input type="text" class="form-control" id="txtname" name="txtname" aria-describedby="emailHelp" />
-          </div>
-          <div class="form-group">
-            <label for="exampleInputEmail1">Email address*</label>
-            <input type="text" class="form-control" id="txtEmail" name="txtEmail" aria-describedby="emailHelp" />
-          </div>
-          <div class="form-group">
-            <label for="exampleInputEmail1">Mobile Number*</label>
-            <input type="text" class="form-control" id="txtMobile" name="txtMobile" aria-describedby="emailHelp"/>
-          </div>
-             <div class="form-group">
-            <label for="exampleInputEmail1">Pan Card Number</label>
-            <input type="text" class="form-control" id="txtpancardno" name="txtpancardno" aria-describedby="emailHelp" style="text-transform: uppercase;" />
-          </div>
-             <div class="form-group">
-            <label for="exampleInputEmail1">Address*</label>
-            <input type="text" class="form-control" id="txtaddress" name="txtaddress" aria-describedby="emailHelp" />
-          </div>
-             <div class="form-group">
-            <label for="exampleInputEmail1">Amount INR*</label>
-            <input type="text" class="form-control" id="txtamount" onkeypress="return IsNumeric(event);" ondrop="return false;" onpaste="return false;" name="txtamount" aria-describedby="emailHelp"/>
-          </div>
-         <!-- <div class="form-group">
-            <label for="exampleTextarea">Note*</label>
-            <textarea class="form-control" id="txtMessage" name="txtMessage" rows="3" placeholder="Enter Note"></textarea>
-          </div>-->
-             <div class="form-group">
-            <label for="exampleTextarea">Verification Code</label>
-         <img src="aspcaptcha.asp" border="0">
-          </div>
-             <div class="form-group">
-            <label for="exampleTextarea">Please enter above code</label>
-         <input name="strCAPTCHA" type="text" class="inp form-control" id="strCAPTCHA" size="10" style="width:70px;">
-          </div>
-            <input type="submit" name="btnsubmit" class="btn btn-primary" value="Submit" class="d_btn" />
-           <p>*All fields are mandatory.</p>
-             <div id="lblprocess4"></div>
-        </form>
-      </div>
-    
-      <div class="clearfix"></div>
+</header>
+
+<main id="main" class="page-body">
+  <div class="wrap">
+    <div class="paynow">
+      <h2 class="people__title reveal">Pay Now</h2>
+
+      <form class="form reveal" name="formp" action="donations-next.asp" method="post" onsubmit="return validate()">
+        <div class="field">
+          <label for="txtname">Name*</label>
+          <input type="text" id="txtname" name="txtname" aria-describedby="emailHelp" />
+        </div>
+
+        <div class="field">
+          <label for="txtEmail">Email address*</label>
+          <input type="text" id="txtEmail" name="txtEmail" aria-describedby="emailHelp" />
+        </div>
+
+        <div class="field">
+          <label for="txtMobile">Mobile Number*</label>
+          <input type="text" id="txtMobile" name="txtMobile" aria-describedby="emailHelp" />
+        </div>
+
+        <div class="field">
+          <label for="txtpancardno">Pan Card Number</label>
+          <input type="text" id="txtpancardno" name="txtpancardno" aria-describedby="emailHelp" style="text-transform: uppercase;" />
+        </div>
+
+        <div class="field">
+          <label for="txtaddress">Address*</label>
+          <input type="text" id="txtaddress" name="txtaddress" aria-describedby="emailHelp" />
+        </div>
+
+        <div class="field">
+          <label for="txtamount">Amount INR*</label>
+          <input type="text" id="txtamount" onkeypress="return IsNumeric(event);" ondrop="return false;" onpaste="return false;" name="txtamount" aria-describedby="emailHelp" />
+        </div>
+
+        <!-- <div class="field">
+          <label for="txtMessage">Note*</label>
+          <textarea id="txtMessage" name="txtMessage" rows="3" placeholder="Enter Note"></textarea>
+        </div> -->
+
+        <div class="field">
+          <label>Verification Code</label>
+          <img src="aspcaptcha.asp" border="0" alt="Verification Code" class="paynow__captcha">
+        </div>
+
+        <div class="field">
+          <label for="strCAPTCHA">Please enter above code</label>
+          <input name="strCAPTCHA" type="text" class="inp paynow__captcha-input" id="strCAPTCHA" size="10">
+        </div>
+
+        <input type="submit" name="btnsubmit" class="btn btn--primary" value="Submit" />
+        <p class="form__note">*All fields are mandatory.</p>
+        <div id="lblprocess4"></div>
+      </form>
     </div>
   </div>
-  <!--#include file="inc-footer.asp"--> 
-</div>
-<script type="text/javascript" src="js/jquery-2.1.4.min.js"></script> 
-<script type="text/javascript" src="js/owl.carousel.min.js"></script> 
-    <script src="js/validate.js"></script>
+</main>
 
-<script type="text/javascript" src="js/jquery-ui.js"></script> 
-<script><!--#include file="js/inc-script.js"--></script>
-     <script>
+<!-- #include file="ui-footer.asp" -->
+
+<script>
 function validate()
 {
         var fieldval,fieldName;	 	

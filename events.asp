@@ -44,12 +44,12 @@ End Sub
 <main id="main" class="page-body">
 <div class="wrap">
     <div class="carousel reveal" id="carousel">
-      <img src="img/rhd-image1.jpg" alt="ITRHD rural heritage photo 1" class="is-active">
-      <img src="img/rhd-image2.jpg" alt="ITRHD rural heritage photo 2" loading="lazy">
-      <img src="img/rhd-image3.jpg" alt="ITRHD rural heritage photo 3" loading="lazy">
-      <img src="img/rhd-image4.jpg" alt="ITRHD rural heritage photo 4" loading="lazy">
-      <img src="img/rhd-image5.jpg" alt="ITRHD rural heritage photo 5" loading="lazy">
-      <img src="img/rhd-image6.jpg" alt="ITRHD rural heritage photo 6" loading="lazy">
+      <img src="img/rhd-image1.webp" alt="ITRHD rural heritage photo 1" class="is-active">
+      <img src="img/rhd-image2.webp" alt="ITRHD rural heritage photo 2" loading="lazy">
+      <img src="img/rhd-image3.webp" alt="ITRHD rural heritage photo 3" loading="lazy">
+      <img src="img/rhd-image4.webp" alt="ITRHD rural heritage photo 4" loading="lazy">
+      <img src="img/rhd-image5.webp" alt="ITRHD rural heritage photo 5" loading="lazy">
+      <img src="img/rhd-image6.webp" alt="ITRHD rural heritage photo 6" loading="lazy">
       <button type="button" class="carousel__btn carousel__btn--prev" data-step="-1" aria-label="Previous image">&#8249;</button>
       <button type="button" class="carousel__btn carousel__btn--next" data-step="1" aria-label="Next image">&#8250;</button>
     </div>

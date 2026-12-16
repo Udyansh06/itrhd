@@ -12,7 +12,7 @@ On Error GoTo 0
     <div class="footer__grid">
       <div>
         <a class="brand" href="index.asp" aria-label="ITRHD &#8212; home">
-          <img class="brand__mark" src="img/logo.jpg" alt="ITRHD logo">
+          <img class="brand__mark" src="img/logo.webp" alt="ITRHD logo">
           <span class="brand__text">
             <span class="brand__name">ITRHD</span>
             <span class="brand__sub">Rural Heritage &amp; Development</span>

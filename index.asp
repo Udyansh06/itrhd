@@ -22,7 +22,7 @@
     <p class="alert__text">
       <strong>13th Annual Handloom &amp; Handicrafts Festival 2026</strong> &#8212; Aga Khan Hall, Bhagwan Das Road, New Delhi, 27&#8211;30 September 2026.
     </p>
-    <a class="alert__link" href="img/popup.jpeg" data-modal-open="posterModal">View poster <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M5 12h14M13 6l6 6-6 6"></path> </svg></a>
+    <a class="alert__link" href="img/popup.webp" data-modal-open="posterModal">View poster <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <path d="M5 12h14M13 6l6 6-6 6"></path> </svg></a>
   </div>
 </section>
 
@@ -171,7 +171,7 @@
 <div class="modal" id="posterModal" role="dialog" aria-modal="true" aria-label="13th Annual Handloom &amp; Handicrafts Festival 2026" data-autoshow hidden>
   <div class="modal__dialog">
     <button type="button" class="modal__close" data-modal-close aria-label="Close poster">&times;</button>
-    <img src="img/popup.jpeg" alt="Poster: 13th Annual Handloom &amp; Handicrafts Festival 2026, Aga Khan Hall, New Delhi, 27 to 30 September 2026">
+    <img src="img/popup.webp" alt="Poster: 13th Annual Handloom &amp; Handicrafts Festival 2026, Aga Khan Hall, New Delhi, 27 to 30 September 2026">
   </div>
 </div>
 

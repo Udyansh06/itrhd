@@ -1,172 +1,220 @@
-﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
+<!-- #include file="data.asp" -->
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-<title>Indian Trust for Rural Heritage and Development (ITRHD)</title>
-<link rel="stylesheet" type="text/css" href="css/font-awesome.min.css"/>
-<link rel="stylesheet" type="text/css" href="css/owl.carousel.css"/>
-<link rel="stylesheet" type="text/css" href="css/bootstrap.css"/>
-<link rel="stylesheet" type="text/css" href="style.css"/>
-<link rel="stylesheet" type="text/css" href="css/responsive.css"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publications &#8212; ITRHD</title>
+<meta name="description" content="Newsletters, vision document, reports, articles and speeches from ITRHD.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;family=Source+Serif+4:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/itrhd-ui.css">
 </head>
 <body>
-<div class="overlay-menu1"></div>
-<div class="overlay-menu2"></div>
-<div class="container-fluid"> 
-  <!--#include file="inc-header.asp"--> 
-  <!--Banner-->
-  <div class="container">
-    <div class="page-header">
-      <nav class="breadcrumb"> <a class="breadcrumb-item" href="/">Home</a> <span class="breadcrumb-item active">Publications</span> </nav>
-    </div>
-    <div class="row magazine mag-size">
-      <h1 class="page-heading">Publications</h1>
-    </div>
-	  
-	  <div class="row magazine mag-size">
-      <h2>Newsletters Roots</h2>
-      <%
-                  set rsNew=conn.execute("select * from magazine_master where type='Newsletters Roots' and status=1 and isdelete=1 order by sortorder desc")
-                  if not rsNew.eof then
-                      while not rsNew.eof                                    
-                  %>
-      <div class="col-lg-3 col-md-3 col-sm-12"> <a href="magazine/<%=rsNew("pdflink")%>" target="_blank"><img src="magazine/<%=rsNew("image")%>" alt="" title=""/></a>
-        <div class="magazine-txt"> <%=rsNew("title") %><%=rsNew("issuesdate") %><br />
-          <a href="magazine/<%=rsNew("pdflink")%>" target="_blank" download="<%=rsNew("pdflink")%>"><i class="fa fa-file-pdf-o" aria-hidden="true"></i>&nbsp; Download PDF </a> </div>
-      </div>
-      <%
-                      rsNew.moveNext
-                      wend
-                  end if
-                  %>
-    </div>
-			
-    <div class="row magazine mag-size">
-      <h2>Vision Document</h2>
-      <%
-                  set rsNew=conn.execute("select * from magazine_master where type='Vision Document' and status=1 and isdelete=1 order by sortorder desc")
-                  if not rsNew.eof then
-                      while not rsNew.eof                                    
-                  %>
-      <div class="col-lg-3 col-md-3 col-sm-12"> <a href="magazine/<%=rsNew("pdflink")%>" target="_blank"><img src="magazine/<%=rsNew("image")%>" alt="" title=""/></a>
-        <div class="magazine-txt"> <%=rsNew("title") %><%=rsNew("issuesdate") %><br />
-          <a href="magazine/<%=rsNew("pdflink")%>" target="_blank" download="<%=rsNew("pdflink")%>"><i class="fa fa-file-pdf-o" aria-hidden="true"></i>&nbsp; Download PDF </a> </div>
-      </div>
-      <%
-                      rsNew.moveNext
-                      wend
-                  end if
-                  %>
-    </div>
-    <div class="row magazine mag-size">
-      <h2>Special Issues</h2>
-      <%
-                  set rsNew=conn.execute("select * from magazine_master where type='Special Issues' and status=1 and isdelete=1 order by sortorder desc")
-                  if not rsNew.eof then
-                      while not rsNew.eof                                    
-                  %>
-      <div class="col-lg-3 col-md-3 col-sm-12"> <a href="magazine/<%=rsNew("pdflink")%>" target="_blank"><img src="magazine/<%=rsNew("image")%>" alt="" title=""/></a>
-        <div class="magazine-txt"> <%=rsNew("title") %><%=rsNew("issuesdate") %><br />
-          <a href="magazine/<%=rsNew("pdflink")%>" target="_blank" download="<%=rsNew("pdflink")%>"><i class="fa fa-file-pdf-o" aria-hidden="true"></i>&nbsp; Download PDF </a> </div>
-      </div>
-      <%
-                      rsNew.moveNext
-                      wend
-                  end if
-                  %>
-    </div>
-    <div class="row magazine mag-size">
-      <h2>Volumes</h2>
-      <%
-                  set rsNew=conn.execute("select * from magazine_master where type='Volumes' and status=1 and isdelete=1 order by sortorder desc")
-                  if not rsNew.eof then
-                      while not rsNew.eof                                    
-                  %>
-      <div class="col-lg-3 col-md-3 col-sm-12"> <a href="magazine/<%=rsNew("pdflink")%>" target="_blank"><img src="magazine/<%=rsNew("image")%>" alt="" title=""/></a>
-        <div class="magazine-txt"> <%=rsNew("title") %><%=rsNew("issuesdate") %><br />
-          <a href="magazine/<%=rsNew("pdflink")%>" target="_blank"><i class="fa fa-file-pdf-o" aria-hidden="true"></i>&nbsp; Download PDF </a> </div>
-      </div>
-      <%
-                      rsNew.moveNext
-                      wend
-                  end if
-                  %>
-    </div>
-    <div class="row magazine mag-size">
-      <h2>Reports & Studies</h2>
-      <%
-                  set rsNew=conn.execute("select * from magazine_master where type='Reports & Studies' and status=1 and isdelete=1 order by sortorder desc")
-                  if not rsNew.eof then
-                      while not rsNew.eof                                    
-                  %>
-      <div class="col-lg-3 col-md-3 col-sm-12"> <a href="magazine/<%=rsNew("pdflink")%>" target="_blank"><img src="magazine/<%=rsNew("image")%>" alt="" title=""/></a>
-        <div class="magazine-txt"> <%=rsNew("title") %><%=rsNew("issuesdate") %><br />
-          <a href="magazine/<%=rsNew("pdflink")%>" target="_blank"><i class="fa fa-file-pdf-o" aria-hidden="true"></i>&nbsp; Download PDF </a> </div>
-      </div>
-      <%
-                      rsNew.moveNext
-                      wend
-                  end if
-                  %>
-    </div>
-    <div class="row magazine mag-size">
-      <h2>Article</h2>
-      <%
-                  set rsNew=conn.execute("select * from magazine_master where type='Article' and status=1 and isdelete=1 order by sortorder desc")
-                  if not rsNew.eof then
-                      while not rsNew.eof                                    
-                  %>
-      <div class="col-lg-3 col-md-3 col-sm-12"> <a href="magazine/<%=rsNew("pdflink")%>" target="_blank"><img src="magazine/<%=rsNew("image")%>" alt="" title=""/></a>
-        <div class="magazine-txt"> <%=rsNew("title") %><%=rsNew("issuesdate") %><br />
-          <a href="magazine/<%=rsNew("pdflink")%>" target="_blank" download="<%=rsNew("pdflink")%>"><i class="fa fa-file-pdf-o" aria-hidden="true"></i>&nbsp; Download PDF </a> </div>
-      </div>
-      <%
-                      rsNew.moveNext
-                      wend
-                  end if
-                  %>
-    </div>
-    <div class="row magazine mag-size">
-      <h2>Speeches/Addresses</h2>
-      <%
-                  set rsNew=conn.execute("select * from magazine_master where type='Speeches/Addresses' and status=1 and isdelete=1 order by sortorder desc")
-                  if not rsNew.eof then
-                      while not rsNew.eof                                    
-                  %>
-      <div class="col-lg-3 col-md-3 col-sm-12"> <a href="magazine/<%=rsNew("pdflink")%>" target="_blank"><img src="magazine/<%=rsNew("image")%>" alt="" title=""/></a>
-        <div class="magazine-txt"> <%=rsNew("title") %><!--<%=rsNew("issuesdate") %>--><br />
-          <a href="magazine/<%=rsNew("pdflink")%>" target="_blank" download="<%=rsNew("pdflink")%>"><i class="fa fa-file-pdf-o" aria-hidden="true"></i>&nbsp; Download PDF </a> </div>
-      </div>
-      
-      <!--  </div>-->
-      <%
-                      rsNew.moveNext
-                      wend
-                  end if
-                  %>
-    </div>
-    <!--#include file="inc-footer.asp"--> 
-  </div>
-</div>
-<script type="text/javascript" src="js/jquery-2.1.4.min.js"></script> 
-<script type="text/javascript" src="js/owl.carousel.min.js"></script> 
-<script>
-$(document).ready(function () {
-        $(window).scroll(function () {
-            var windowposhead = $(window).scrollTop();
-            if (windowposhead > 200) {
-                $('.scrolltophead').fadeIn();
-            } else {
-                $('.scrolltophead').fadeOut();
-            }
-        });
-        $(".scrolltophead").click(function () {
-            $("html, body").animate({ scrollTop: 0 }, 500);
-        });     
-	});
 
-</script> 
-<script><!--#include file="js/inc-script.js"--></script>
+<!-- #include file="ui-header.asp" -->
+
+<header class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="index.asp">Home</a>
+      <span aria-current="page">Publications</span>
+    </nav>
+    <h1 class="page-title reveal is-visible">Publications</h1>
+  </div>
+</header>
+
+<main id="main" class="page-body">
+  <div class="wrap">
+    <div class="carousel reveal" id="carousel">
+      <img src="img/rhd-image1.webp" alt="ITRHD rural heritage photo 1" class="is-active">
+      <img src="img/rhd-image2.webp" alt="ITRHD rural heritage photo 2" loading="lazy">
+      <img src="img/rhd-image3.webp" alt="ITRHD rural heritage photo 3" loading="lazy">
+      <img src="img/rhd-image4.webp" alt="ITRHD rural heritage photo 4" loading="lazy">
+      <img src="img/rhd-image5.webp" alt="ITRHD rural heritage photo 5" loading="lazy">
+      <img src="img/rhd-image6.webp" alt="ITRHD rural heritage photo 6" loading="lazy">
+      <button type="button" class="carousel__btn carousel__btn--prev" data-step="-1" aria-label="Previous image">&#8249;</button>
+      <button type="button" class="carousel__btn carousel__btn--next" data-step="1" aria-label="Next image">&#8250;</button>
+    </div>
+  </div>
+  <div class="wrap">
+        <section class="pubs">
+      <h2 class="people__title reveal">Newsletters Roots</h2>
+      <div class="pubs__grid">
+<%
+set rsNew=conn.execute("select * from magazine_master where type='Newsletters Roots' and status=1 and isdelete=1 order by sortorder desc")
+if not rsNew.eof then
+  while not rsNew.eof
+%>
+        <article class="pub reveal">
+          <a class="pub__cover" href="magazine/<%=rsNew("pdflink")%>" target="_blank"><img src="magazine/<%=rsNew("image")%>" alt="<%=rsNew("title")%>" loading="lazy"></a>
+          <div class="pub__txt">
+          <span class="pub__title"><%=rsNew("title")%></span>
+          <span class="pub__date"><%=rsNew("issuesdate")%></span>
+          <a class="pub__dl" href="magazine/<%=rsNew("pdflink")%>" target="_blank" download="<%=rsNew("pdflink")%>">Download PDF</a>
+          </div>
+        </article>
+<%
+    rsNew.moveNext
+  wend
+end if
+%>
+      </div>
+    </section>
+    <section class="pubs">
+      <h2 class="people__title reveal">Vision Document</h2>
+      <div class="pubs__grid">
+<%
+set rsNew=conn.execute("select * from magazine_master where type='Vision Document' and status=1 and isdelete=1 order by sortorder desc")
+if not rsNew.eof then
+  while not rsNew.eof
+%>
+        <article class="pub reveal">
+          <a class="pub__cover" href="magazine/<%=rsNew("pdflink")%>" target="_blank"><img src="magazine/<%=rsNew("image")%>" alt="<%=rsNew("title")%>" loading="lazy"></a>
+          <div class="pub__txt">
+          <span class="pub__title"><%=rsNew("title")%></span>
+          <span class="pub__date"><%=rsNew("issuesdate")%></span>
+          <a class="pub__dl" href="magazine/<%=rsNew("pdflink")%>" target="_blank" download="<%=rsNew("pdflink")%>">Download PDF</a>
+          </div>
+        </article>
+<%
+    rsNew.moveNext
+  wend
+end if
+%>
+      </div>
+    </section>
+    <section class="pubs">
+      <h2 class="people__title reveal">Special Issues</h2>
+      <div class="pubs__grid">
+<%
+set rsNew=conn.execute("select * from magazine_master where type='Special Issues' and status=1 and isdelete=1 order by sortorder desc")
+if not rsNew.eof then
+  while not rsNew.eof
+%>
+        <article class="pub reveal">
+          <a class="pub__cover" href="magazine/<%=rsNew("pdflink")%>" target="_blank"><img src="magazine/<%=rsNew("image")%>" alt="<%=rsNew("title")%>" loading="lazy"></a>
+          <div class="pub__txt">
+          <span class="pub__title"><%=rsNew("title")%></span>
+          <span class="pub__date"><%=rsNew("issuesdate")%></span>
+          <a class="pub__dl" href="magazine/<%=rsNew("pdflink")%>" target="_blank" download="<%=rsNew("pdflink")%>">Download PDF</a>
+          </div>
+        </article>
+<%
+    rsNew.moveNext
+  wend
+end if
+%>
+      </div>
+    </section>
+    <section class="pubs">
+      <h2 class="people__title reveal">Volumes</h2>
+      <div class="pubs__grid">
+<%
+set rsNew=conn.execute("select * from magazine_master where type='Volumes' and status=1 and isdelete=1 order by sortorder desc")
+if not rsNew.eof then
+  while not rsNew.eof
+%>
+        <article class="pub reveal">
+          <a class="pub__cover" href="magazine/<%=rsNew("pdflink")%>" target="_blank"><img src="magazine/<%=rsNew("image")%>" alt="<%=rsNew("title")%>" loading="lazy"></a>
+          <div class="pub__txt">
+          <span class="pub__title"><%=rsNew("title")%></span>
+          <span class="pub__date"><%=rsNew("issuesdate")%></span>
+          <a class="pub__dl" href="magazine/<%=rsNew("pdflink")%>" target="_blank">Download PDF</a>
+          </div>
+        </article>
+<%
+    rsNew.moveNext
+  wend
+end if
+%>
+      </div>
+    </section>
+    <section class="pubs">
+      <h2 class="people__title reveal">Reports &amp; Studies</h2>
+      <div class="pubs__grid">
+<%
+set rsNew=conn.execute("select * from magazine_master where type='Reports & Studies' and status=1 and isdelete=1 order by sortorder desc")
+if not rsNew.eof then
+  while not rsNew.eof
+%>
+        <article class="pub reveal">
+          <a class="pub__cover" href="magazine/<%=rsNew("pdflink")%>" target="_blank"><img src="magazine/<%=rsNew("image")%>" alt="<%=rsNew("title")%>" loading="lazy"></a>
+          <div class="pub__txt">
+          <span class="pub__title"><%=rsNew("title")%></span>
+          <span class="pub__date"><%=rsNew("issuesdate")%></span>
+          <a class="pub__dl" href="magazine/<%=rsNew("pdflink")%>" target="_blank">Download PDF</a>
+          </div>
+        </article>
+<%
+    rsNew.moveNext
+  wend
+end if
+%>
+      </div>
+    </section>
+    <section class="pubs">
+      <h2 class="people__title reveal">Article</h2>
+      <div class="pubs__grid">
+<%
+set rsNew=conn.execute("select * from magazine_master where type='Article' and status=1 and isdelete=1 order by sortorder desc")
+if not rsNew.eof then
+  while not rsNew.eof
+%>
+        <article class="pub reveal">
+          <a class="pub__cover" href="magazine/<%=rsNew("pdflink")%>" target="_blank"><img src="magazine/<%=rsNew("image")%>" alt="<%=rsNew("title")%>" loading="lazy"></a>
+          <div class="pub__txt">
+          <span class="pub__title"><%=rsNew("title")%></span>
+          <span class="pub__date"><%=rsNew("issuesdate")%></span>
+          <a class="pub__dl" href="magazine/<%=rsNew("pdflink")%>" target="_blank" download="<%=rsNew("pdflink")%>">Download PDF</a>
+          </div>
+        </article>
+<%
+    rsNew.moveNext
+  wend
+end if
+%>
+      </div>
+    </section>
+    <section class="pubs">
+      <h2 class="people__title reveal">Speeches/Addresses</h2>
+      <div class="pubs__grid">
+<%
+set rsNew=conn.execute("select * from magazine_master where type='Speeches/Addresses' and status=1 and isdelete=1 order by sortorder desc")
+if not rsNew.eof then
+  while not rsNew.eof
+%>
+        <article class="pub reveal">
+          <a class="pub__cover" href="magazine/<%=rsNew("pdflink")%>" target="_blank"><img src="magazine/<%=rsNew("image")%>" alt="<%=rsNew("title")%>" loading="lazy"></a>
+          <div class="pub__txt">
+          <span class="pub__title"><%=rsNew("title")%></span>
+          <a class="pub__dl" href="magazine/<%=rsNew("pdflink")%>" target="_blank" download="<%=rsNew("pdflink")%>">Download PDF</a>
+          </div>
+        </article>
+<%
+    rsNew.moveNext
+  wend
+end if
+%>
+      </div>
+    </section>
+  </div>
+</main>
+
+<!-- #include file="ui-footer.asp" -->
+<script>
+(function(){
+  var c=document.getElementById('carousel'), s=c.querySelectorAll('img'), i=0, t;
+  var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function go(n){s[i].classList.remove('is-active'); i=(n+s.length)%s.length; s[i].classList.add('is-active');}
+  function stop(){clearInterval(t);}
+  function play(){stop(); if(!still) t=setInterval(function(){go(i+1);},5000);}
+  c.addEventListener('click',function(e){var b=e.target.closest('[data-step]'); if(b) go(i+Number(b.getAttribute('data-step')));});
+  c.addEventListener('mouseenter',stop); c.addEventListener('mouseleave',play);
+  c.addEventListener('focusin',stop); c.addEventListener('focusout',play);
+  play();
+})();
+</script>
 </body>
 </html>

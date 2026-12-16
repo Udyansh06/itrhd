@@ -139,15 +139,15 @@ end if%>
  <div class="container">
 <section>
       <div class="logo">
-        <a href="/"><img src="img/logo.jpg" /></a>
+        <a href="/"><img src="img/logo.webp" /></a>
       </div>
       <div class="banner">
-        <div class="item"><img src="img/rhd-image1.jpg" /></div>
-        <div class="item"><img src="img/rhd-image2.jpg" /></div>
-        <div class="item"><img src="img/rhd-image3.jpg" /></div>
-        <div class="item"><img src="img/rhd-image4.jpg" /></div>
-        <div class="item"><img src="img/rhd-image5.jpg" /></div>
-        <div class="item"><img src="img/rhd-image6.jpg" /></div>
+        <div class="item"><img src="img/rhd-image1.webp" /></div>
+        <div class="item"><img src="img/rhd-image2.webp" /></div>
+        <div class="item"><img src="img/rhd-image3.webp" /></div>
+        <div class="item"><img src="img/rhd-image4.webp" /></div>
+        <div class="item"><img src="img/rhd-image5.webp" /></div>
+        <div class="item"><img src="img/rhd-image6.webp" /></div>
       </div>      
       <div class="clearfix"></div>
     </section>    

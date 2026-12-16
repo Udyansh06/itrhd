@@ -411,15 +411,15 @@
     <div class="container">
       <section>
         <div class="logo">
-          <a href="/"><img src="img/logo.jpg" /></a>
+          <a href="/"><img src="img/logo.webp" /></a>
         </div>
         <div class="banner">
-          <div class="item"><img src="img/rhd-image1.jpg" /></div>
-          <div class="item"><img src="img/rhd-image2.jpg" /></div>
-          <div class="item"><img src="img/rhd-image3.jpg" /></div>
-          <div class="item"><img src="img/rhd-image4.jpg" /></div>
-          <div class="item"><img src="img/rhd-image5.jpg" /></div>
-          <div class="item"><img src="img/rhd-image6.jpg" /></div>
+          <div class="item"><img src="img/rhd-image1.webp" /></div>
+          <div class="item"><img src="img/rhd-image2.webp" /></div>
+          <div class="item"><img src="img/rhd-image3.webp" /></div>
+          <div class="item"><img src="img/rhd-image4.webp" /></div>
+          <div class="item"><img src="img/rhd-image5.webp" /></div>
+          <div class="item"><img src="img/rhd-image6.webp" /></div>
         </div>
         <div class="clearfix"></div>
 
@@ -483,7 +483,7 @@
           <h5> <a href="https://www.itrhd.com/magazine/21-JAN-Barmer-for-Website-News-Events-converted-main.pdf"
               target="_blank" class="blink1"> BARMER CRAFTS <br><span>At</span> <br>MEHRANGARH <br>FORT, JODHPUR</a> <a
               href="https://www.itrhd.com/magazine/21-JAN-Barmer-for-Website-News-Events-converted-main.pdf"
-              target="_blank" class="blink1 dis-mar"><img src="img/logo.jpg"></a> </h5>
+              target="_blank" class="blink1 dis-mar"><img src="img/logo.webp"></a> </h5>
         </div>
       </div>
 
@@ -508,7 +508,7 @@ STRATEGY FOR SUSTAINABLE TOURISM IN THE<br>KHAJURAHO HERITAGE REGION<br>Presenta
 
       <div class="col-lg-4 col-md-4 col-sm-12 content3">
         <div class="heading1">
-          <h5><img src="img/logo.jpg" class=""> <Span class="blink1 dis-mar1"> FOLK MUSIC WORKSHOP<br> BARNAWA <br><a
+          <h5><img src="img/logo.webp" class=""> <Span class="blink1 dis-mar1"> FOLK MUSIC WORKSHOP<br> BARNAWA <br><a
                 href="https://www.youtube.com/embed/GOxeanctzXU" target="_blank" class="blink1">Video</a> <br><a
                 href="https://www.itrhd.com/magazine/27-Oct-Barnawa-Music-Workshop.pdf" target="_blank"
                 class="blink1">News Update</a> </Span> </h5>
@@ -521,7 +521,7 @@ STRATEGY FOR SUSTAINABLE TOURISM IN THE<br>KHAJURAHO HERITAGE REGION<br>Presenta
                 WHILE <br>PLANTING TREES
               </a><br><a href="video/video-planting-for-blackbucks.mp4" target="_blank" class="blink1">Video</a> <br><a
                 href="pdf/saving-the-blackbuck.pdf" target="_blank" class="blink1">News Update</a></span> <a
-              href="pdf/saving-the-blackbuck.pdf" target="_blank" class="blink1 dis-mar"><img src="img/logo.jpg"></a>
+              href="pdf/saving-the-blackbuck.pdf" target="_blank" class="blink1 dis-mar"><img src="img/logo.webp"></a>
           </h5>
         </div>
       </div>
@@ -541,7 +541,7 @@ STRATEGY FOR SUSTAINABLE TOURISM IN THE<br>KHAJURAHO HERITAGE REGION<br>Presenta
       <!--
 		<div class="col-lg-4 col-md-4 col-sm-12 content3">
 		<div class="heading1">
-			<h5><img src="img/logo.jpg"> <Span class="blink1">TREE PLANTATION DRIVES 2021<br><a href="magazine/27-Oct-Barmer-Tree-Plantation.pdf" target="_blank" class="blink1">Barmer</a><br><a href="magazine/Tree Plantation Drive Azamgarh 2021.pdf" target="_blank" class="blink1"> Azamgarh</a><br><a href="magazine/Jharkhand.pdf" target="_blank" class="blink1">Jharkhand</a></span>  </h5>
+			<h5><img src="img/logo.webp"> <Span class="blink1">TREE PLANTATION DRIVES 2021<br><a href="magazine/27-Oct-Barmer-Tree-Plantation.pdf" target="_blank" class="blink1">Barmer</a><br><a href="magazine/Tree Plantation Drive Azamgarh 2021.pdf" target="_blank" class="blink1"> Azamgarh</a><br><a href="magazine/Jharkhand.pdf" target="_blank" class="blink1">Jharkhand</a></span>  </h5>
 		</div>
 	</div>
 -->
@@ -559,7 +559,7 @@ STRATEGY FOR SUSTAINABLE TOURISM IN THE<br>KHAJURAHO HERITAGE REGION<br>Presenta
 
 	<div class="col-lg-4 col-md-4 col-sm-12 content3">
 		<div class="heading1">
-			<h5><a href="https://www.itrhd.com/magazine/27-Oct-Barnawa-Music-Workshop.pdf" target="_blank" class="blink1"><img src="img/logo.jpg"></a> <a href="https://www.itrhd.com/magazine/27-Oct-Barnawa-Music-Workshop.pdf" target="_blank" class="blink1"> FOLK MUSIC WORKSHOP<br>
+			<h5><a href="https://www.itrhd.com/magazine/27-Oct-Barnawa-Music-Workshop.pdf" target="_blank" class="blink1"><img src="img/logo.webp"></a> <a href="https://www.itrhd.com/magazine/27-Oct-Barnawa-Music-Workshop.pdf" target="_blank" class="blink1"> FOLK MUSIC WORKSHOP<br>
 BARNAWA<br> News Update</a>  </h5>
 		</div>
 	</div>

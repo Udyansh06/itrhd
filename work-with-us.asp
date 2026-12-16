@@ -1,93 +1,100 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml">
+<!-- #include file="data.asp" -->
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-<title>Indian Trust for Rural Heritage and Development (ITRHD)</title>
-<link rel="stylesheet" type="text/css" href="css/font-awesome.min.css"/>
-<link rel="stylesheet" type="text/css" href="css/owl.carousel.css"/>
-<link rel="stylesheet" type="text/css" href="css/bootstrap.css"/>
-<link rel="stylesheet" type="text/css" href="style.css"/>
-<link rel="stylesheet" type="text/css" href="css/responsive.css"/>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work With Us &#8212; ITRHD</title>
+<meta name="description" content="Volunteer with the Indian Trust for Rural Heritage and Development (ITRHD): areas where volunteers can help with heritage conservation and rural development.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;family=Source+Serif+4:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/itrhd-ui.css">
 </head>
 <body>
-<div class="overlay-menu1"></div>
-<div class="overlay-menu2"></div>
-<div class="full-wraper"> 
-  <!--#include file="inc-header.asp"--> 
-  <!--Banner-->
-  <div class="container">
-    <div class="page-header">
-      <nav class="breadcrumb"> <a class="breadcrumb-item" href="/">Home</a> <span class="breadcrumb-item active">Work with us</span> </nav>
-    </div>
-      <div class="col-lg-12">
-       <h1 class="page-heading">Work With Us</h1>
-      	<p>ITRHD is focussed on heritage & culture conservation and restoration in rural India. Several programmes have already started in some of the states of India. Few projects pertaining to primary school education, women skill development and empowerment, youth vocational training and skill development , improvement in design and skills of craftsmen etc has already started in some of the villages BUT need of volunteers is always felt in all the spheres mentioned earlier.</p>
-        <p><strong>Following few areas could be looked in to for potential volunteers:-</strong></p>
-          <ul>
-			<li>ITRHD Website administration, management and improvement in the content, visibility and reach of the website.
-The website needs some fresh approach and ideas so it may become much more visible to people who are interested in heritage and culture conservation.</li>
-            <li>Ability and knowledge of raising funds from agencies/organisations outside India, for various programmes and projects of ITRHD.
-Like most of the NGO’s ITRHD is also in constant need to tap new sources of ideas and funds so that the vibrancy in the organisation is maintained and projects are successfully completed for the benefit of villagers.</li>
-            <li>Expertise in conceiving and writing project proposal keeping key goals of ITRHD in mind and applying to relevant organisations for grant funding.
-The art of project proposal writing is very critical and expertise and experience of proposal writer is very much important in getting the required grading for receiving funding.</li>
-            <li>Developing & hoisting the commercial website of craftsmen (handloom brocade weavers and terracotta potters).
-Training the rural youth in managing this website by putting up product photo and features, getting orders and shipping orders and managing the payment system in India and abroad.</li>
-            <li>Keeping the profile high of ITRHD through social media, tweet, face book etc.</li>          
-            <li>Some of the project need skilled hands in restoration of historically important sites. Hence it is important that the local youth is trained in restoration and conservation techniques and modern methods of preservation.
-For example in MALUTI village the restoration of century old terracotta temples need constant preservation support from the locals.</li>
-            <li>To promote the philosophy of ITRHD & to provide livelihood support to locals, it is very important that on regular basis seminars, exhibition, workshops etc are held. With the team of volunteers it would be possible to conceive, structure and conduct such events with new ideas, concepts and energy.</li>
-          </ul>
-          
-        <div class="col-lg-6 col-md-6 col-sm-6">
-        <h2>Your Details</h2>
-        <form>
-          <div class="form-group">
-            <label for="exampleInputEmail1">Name*</label>
-            <input type="text" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter Name" required="required">
-          </div>
-          <div class="form-group">
-            <label for="exampleInputEmail1">Email address*</label>
-            <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter email" required="required">
-          </div>
-          <div class="form-group">
-            <label for="exampleInputEmail1">Contact Number*</label>
-            <input type="number" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter Number" required="required">
-          </div>
-          <div class="form-group">
-            <label for="exampleTextarea">Why work with us*</label>
-            <textarea class="form-control" id="exampleTextarea" rows="3" placeholder="Why work with us"></textarea>
-          </div>
-          <button type="submit" class="btn btn-primary">Submit</button>
-          <p>*All fields are mandatory.</p>
-        </form>
-        </div>
-        <div class="clearfix"></div>
-      </div>
-      <div class="clearfix"></div>
 
-    
-    <!--#include file="inc-footer.asp"--> 
+<!-- #include file="ui-header.asp" -->
+
+<header class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="index.asp">Home</a>
+      <span aria-current="page">Work With Us</span>
+    </nav>
+    <h1 class="page-title reveal is-visible">Work With Us</h1>
   </div>
-</div>
-<script type="text/javascript" src="js/jquery-2.1.4.min.js"></script> 
-<script type="text/javascript" src="js/owl.carousel.min.js"></script> 
-<script>
-$(document).ready(function () {
-        $(window).scroll(function () {
-            var windowposhead = $(window).scrollTop();
-            if (windowposhead > 200) {
-                $('.scrolltophead').fadeIn();
-            } else {
-                $('.scrolltophead').fadeOut();
-            }
-        });
-        $(".scrolltophead").click(function () {
-            $("html, body").animate({ scrollTop: 0 }, 500);
-        });     
-	});
+</header>
 
+<main id="main" class="page-body">
+  <div class="wrap">
+    <div class="carousel reveal" id="carousel">
+      <img src="img/rhd-image1.webp" alt="ITRHD rural heritage photo 1" class="is-active">
+      <img src="img/rhd-image2.webp" alt="ITRHD rural heritage photo 2" loading="lazy">
+      <img src="img/rhd-image3.webp" alt="ITRHD rural heritage photo 3" loading="lazy">
+      <img src="img/rhd-image4.webp" alt="ITRHD rural heritage photo 4" loading="lazy">
+      <img src="img/rhd-image5.webp" alt="ITRHD rural heritage photo 5" loading="lazy">
+      <img src="img/rhd-image6.webp" alt="ITRHD rural heritage photo 6" loading="lazy">
+      <button type="button" class="carousel__btn carousel__btn--prev" data-step="-1" aria-label="Previous image">&#8249;</button>
+      <button type="button" class="carousel__btn carousel__btn--next" data-step="1" aria-label="Next image">&#8250;</button>
+    </div>
+  </div>
+  <div class="wrap article">
+    <aside class="reveal article__aside">The need of volunteers is always felt in all the spheres of ITRHD&#8217;s work.</aside>
+    <div class="article__body">
+      <p class="reveal">ITRHD is focussed on heritage &amp; culture conservation and restoration in rural India. Several programmes have already started in some of the states of India. Few projects pertaining to primary school education, women skill development and empowerment, youth vocational training and skill development , improvement in design and skills of craftsmen etc has already started in some of the villages BUT need of volunteers is always felt in all the spheres mentioned earlier.</p>
+      <p class="reveal"><strong>Following few areas could be looked in to for potential volunteers:-</strong></p>
+      <ul class="page-list">
+        <li class="reveal">ITRHD Website administration, management and improvement in the content, visibility and reach of the website.
+The website needs some fresh approach and ideas so it may become much more visible to people who are interested in heritage and culture conservation.</li>
+        <li class="reveal">Ability and knowledge of raising funds from agencies/organisations outside India, for various programmes and projects of ITRHD.
+Like most of the NGO&#8217;s ITRHD is also in constant need to tap new sources of ideas and funds so that the vibrancy in the organisation is maintained and projects are successfully completed for the benefit of villagers.</li>
+        <li class="reveal">Expertise in conceiving and writing project proposal keeping key goals of ITRHD in mind and applying to relevant organisations for grant funding.
+The art of project proposal writing is very critical and expertise and experience of proposal writer is very much important in getting the required grading for receiving funding.</li>
+        <li class="reveal">Developing &amp; hoisting the commercial website of craftsmen (handloom brocade weavers and terracotta potters).
+Training the rural youth in managing this website by putting up product photo and features, getting orders and shipping orders and managing the payment system in India and abroad.</li>
+        <li class="reveal">Keeping the profile high of ITRHD through social media, tweet, face book etc.</li>
+        <li class="reveal">Some of the project need skilled hands in restoration of historically important sites. Hence it is important that the local youth is trained in restoration and conservation techniques and modern methods of preservation.
+For example in MALUTI village the restoration of century old terracotta temples need constant preservation support from the locals.</li>
+        <li class="reveal">To promote the philosophy of ITRHD &amp; to provide livelihood support to locals, it is very important that on regular basis seminars, exhibition, workshops etc are held. With the team of volunteers it would be possible to conceive, structure and conduct such events with new ideas, concepts and energy.</li>
+      </ul>
+      <h2 class="people__title reveal">Your Details</h2>
+      <form class="form reveal">
+        <div class="field">
+          <label for="wwu-name">Name*</label>
+          <input type="text" id="wwu-name" placeholder="Enter Name" required>
+        </div>
+        <div class="field">
+          <label for="wwu-email">Email address*</label>
+          <input type="email" id="wwu-email" placeholder="Enter email" required>
+        </div>
+        <div class="field">
+          <label for="wwu-phone">Contact Number*</label>
+          <input type="number" id="wwu-phone" placeholder="Enter Number" required>
+        </div>
+        <div class="field">
+          <label for="wwu-why">Why work with us*</label>
+          <textarea id="wwu-why" rows="4" placeholder="Why work with us"></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary">Submit</button>
+        <p class="form__note">*All fields are mandatory.</p>
+      </form>
+    </div>
+  </div>
+</main>
+
+<!-- #include file="ui-footer.asp" -->
+<script>
+(function(){
+  var c=document.getElementById('carousel'), s=c.querySelectorAll('img'), i=0, t;
+  var still=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function go(n){s[i].classList.remove('is-active'); i=(n+s.length)%s.length; s[i].classList.add('is-active');}
+  function stop(){clearInterval(t);}
+  function play(){stop(); if(!still) t=setInterval(function(){go(i+1);},5000);}
+  c.addEventListener('click',function(e){var b=e.target.closest('[data-step]'); if(b) go(i+Number(b.getAttribute('data-step')));});
+  c.addEventListener('mouseenter',stop); c.addEventListener('mouseleave',play);
+  c.addEventListener('focusin',stop); c.addEventListener('focusout',play);
+  play();
+})();
 </script>
-<script><!--#include file="js/inc-script.js"--></script>
 </body>
 </html>
