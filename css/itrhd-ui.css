@@ -983,3 +983,54 @@ a.tabs__tab{display:inline-block; text-decoration:none;}
   .projects{grid-template-columns:1fr; gap:1.5rem;}
   .sidenav{position:static;}
 }
+/* ==============================================================
+   Larger, higher-legibility navbar typography
+   ============================================================== */
+.utility{font-size:.9375rem;}
+.utility__inner{max-width:1440px;}
+.utility__links{gap:1.15rem;}
+
+.nav__inner{max-width:1480px; padding:.8rem 1.25rem;}
+.brand__name{font-size:1.45rem;}
+.brand__sub{font-size:.75rem;}
+
+.nav__menu{gap:1rem;}
+.nav__link{font-size:1rem; font-weight:600;}
+.nav__link .chev{width:16px; height:16px;}
+.nav__actions .btn{font-size:.9375rem; padding:.65rem 1.15rem;}
+
+.drop a{font-size:1.0625rem; padding:.75rem .95rem;}
+.drop--wide{min-width:360px;}
+.drop--wide a{font-size:1rem; padding:.55rem .95rem;}
+.drop__label{font-size:.75rem;}
+
+/* Prevent wrapping on 1280px–1399px laptops */
+@media (max-width:1399px){
+  .brand__sub{display:none;}
+  .nav__actions .btn--ghost{display:none;}
+  .nav__menu{gap:.75rem;}
+  .nav__link{font-size:.9375rem;}
+  .nav__actions .btn--primary{font-size:.9rem; padding:.6rem 1rem;}
+}
+@media (max-width:1279px){
+  .utility__links{display:none;}
+}
+@media (max-width:1140px){
+  .nav__menu{gap:.5rem;}
+  .nav__link{font-size:.875rem; padding:.6rem 0;}
+  .nav__actions .btn--primary{font-size:.85rem; padding:.55rem .85rem;}
+}
+
+/* Larger touch-friendly text in the mobile drawer */
+@media (max-width:899px){
+  .nav__link{font-size:1.125rem; padding:1.05rem 0;}
+  .drop a,.drop--wide a{font-size:1rem; padding:.6rem .65rem;}
+  .nav__panel-foot .btn{font-size:1rem; padding:.8rem 1.15rem;}
+}
+@media (max-width:600px){
+  .utility{font-size:.875rem;}
+}
+@media (max-width:380px){
+  .nav__actions .btn--primary{font-size:.8rem; padding:.5rem .7rem;}
+}
+
