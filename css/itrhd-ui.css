@@ -983,8 +983,9 @@ a.tabs__tab{display:inline-block; text-decoration:none;}
   .projects{grid-template-columns:1fr; gap:1.5rem;}
   .sidenav{position:static;}
 }
+
 /* ==============================================================
-   Larger, higher-legibility navbar typography
+   Navbar typography & full-device responsiveness
    ============================================================== */
 .utility{font-size:.9375rem;}
 .utility__inner{max-width:1440px;}
@@ -996,41 +997,189 @@ a.tabs__tab{display:inline-block; text-decoration:none;}
 
 .nav__menu{gap:1rem;}
 .nav__link{font-size:1rem; font-weight:600;}
-.nav__link .chev{width:16px; height:16px;}
+.nav__link .chev{width:16px; height:16px; flex:none;}
 .nav__actions .btn{font-size:.9375rem; padding:.65rem 1.15rem;}
 
 .drop a{font-size:1.0625rem; padding:.75rem .95rem;}
-.drop--wide{min-width:360px;}
+.drop--wide{
+  min-width:360px;
+  max-width:calc(100vw - 2rem);
+  left:auto; right:0;
+  transform:translateY(-6px);
+}
+.has-drop:hover > .drop--wide,
+.has-drop:focus-within > .drop--wide,
+.has-drop.is-open > .drop--wide{transform:translateY(0);}
 .drop--wide a{font-size:1rem; padding:.55rem .95rem;}
 .drop__label{font-size:.75rem;}
 
-/* Prevent wrapping on 1280px–1399px laptops */
+@media (min-width:1200px){
+  .nav__scrim,
+  .nav__panel-foot{display:none;}
+}
+
+/* Standard laptops (1200px–1399px): keep all 9 links on one row */
 @media (max-width:1399px){
   .brand__sub{display:none;}
   .nav__actions .btn--ghost{display:none;}
-  .nav__menu{gap:.75rem;}
-  .nav__link{font-size:.9375rem;}
+  .nav__menu{gap:.65rem;}
+  .nav__link{font-size:.9375rem; padding:.6rem 0;}
   .nav__actions .btn--primary{font-size:.9rem; padding:.6rem 1rem;}
 }
 @media (max-width:1279px){
   .utility__links{display:none;}
 }
-@media (max-width:1140px){
-  .nav__menu{gap:.5rem;}
-  .nav__link{font-size:.875rem; padding:.6rem 0;}
-  .nav__actions .btn--primary{font-size:.85rem; padding:.55rem .85rem;}
+
+/* Tablets, small laptops & mobile (<= 1199px): slide-out drawer */
+@media (max-width:1199px){
+  .nav::before{
+    background:#fff;
+    -webkit-backdrop-filter:none;
+    backdrop-filter:none;
+  }
+  .nav__inner{
+    padding:.65rem 1rem;
+    gap:.65rem;
+    justify-content:flex-start;
+  }
+  .brand{margin-right:auto;}
+  .brand__sub{display:none;}
+
+  .nav__actions{margin-left:0; gap:.5rem;}
+  .nav__actions .btn--ghost{display:none;}
+  .nav__actions .btn--primary{
+    min-height:44px;
+    padding:.55rem 1rem;
+    font-size:.9375rem;
+  }
+
+  .nav__toggle{
+    display:inline-flex;
+    margin-left:0;
+    width:44px; height:44px;
+  }
+  .nav__toggle[aria-expanded="true"]{
+    position:fixed;
+    top:.85rem; right:1rem;
+    z-index:110;
+    box-shadow:var(--shadow-sm);
+  }
+
+  .nav__scrim:not([hidden]),
+  .nav__scrim.is-open{display:block;}
+
+  .nav__panel{
+    position:fixed; top:0; right:0; bottom:0; z-index:95;
+    width:min(380px, 88vw);
+    height:100vh; height:100dvh;
+    margin:0;
+    padding:4.75rem 1.25rem max(2rem, env(safe-area-inset-bottom));
+    background:#fff;
+    flex-direction:column;
+    align-items:stretch;
+    justify-content:flex-start;
+    gap:0;
+    overflow-y:auto;
+    overscroll-behavior:contain;
+    -webkit-overflow-scrolling:touch;
+    transform:translateX(101%);
+    visibility:hidden;
+    box-shadow:-24px 0 70px -24px rgba(21,35,32,.5);
+    transition:transform .35s cubic-bezier(.4,0,.2,1), visibility .35s;
+  }
+  .nav__panel.is-open{transform:translateX(0); visibility:visible;}
+
+  .nav__menu{flex-direction:column; align-items:stretch; gap:0; width:100%;}
+  .nav__menu > li{width:100%;}
+  .nav__link{
+    width:100%;
+    min-height:48px;
+    justify-content:space-between;
+    padding:.85rem 0;
+    border-bottom:1px solid var(--line);
+    font-size:1.125rem;
+    font-weight:600;
+    white-space:normal;
+  }
+  .nav__link--news{justify-content:flex-start; gap:.55rem;}
+  .nav__link::after{display:none;}
+
+  .drop,
+  .drop--wide{
+    position:static;
+    left:auto; right:auto; top:auto;
+    min-width:0; max-width:none; width:100%;
+    padding:0 0 0 .85rem;
+    border:0; border-radius:0; box-shadow:none;
+    opacity:1; visibility:visible; transform:none;
+    display:flex; flex-direction:column;
+    max-height:0; overflow:hidden;
+    transition:max-height .3s ease, padding-block .3s ease;
+  }
+  .has-drop:hover > .drop,
+  .has-drop:focus-within > .drop,
+  .has-drop.is-open > .drop,
+  .has-drop:hover > .drop--wide,
+  .has-drop:focus-within > .drop--wide,
+  .has-drop.is-open > .drop--wide{transform:none;}
+  .has-drop.is-open > .drop{
+    max-height:600px;
+    padding:.35rem 0 .85rem .85rem;
+    border-bottom:1px solid var(--line);
+  }
+  .has-drop.is-open > .drop.drop--wide{
+    max-height:2400px;
+    overflow:visible;
+  }
+  .drop a,
+  .drop--wide a{
+    padding:.65rem .75rem;
+    font-size:1rem;
+    line-height:1.35;
+    color:var(--body);
+  }
+  .drop__label{padding:.65rem .75rem .25rem; font-size:.75rem;}
+
+  .nav__panel-foot{
+    display:flex; flex-direction:column; gap:.75rem;
+    margin-top:1.5rem;
+  }
+  .nav__panel-foot .btn{
+    width:100%;
+    min-height:46px;
+    font-size:1rem;
+    padding:.75rem 1.1rem;
+  }
 }
 
-/* Larger touch-friendly text in the mobile drawer */
-@media (max-width:899px){
-  .nav__link{font-size:1.125rem; padding:1.05rem 0;}
-  .drop a,.drop--wide a{font-size:1rem; padding:.6rem .65rem;}
-  .nav__panel-foot .btn{font-size:1rem; padding:.8rem 1.15rem;}
-}
+/* Phones (<= 600px) */
 @media (max-width:600px){
-  .utility{font-size:.875rem;}
-}
-@media (max-width:380px){
-  .nav__actions .btn--primary{font-size:.8rem; padding:.5rem .7rem;}
+  .utility{font-size:.8125rem; line-height:1.35;}
+  .utility__inner{padding:.45rem 1rem;}
+  .utility__note{align-items:flex-start;}
+  .utility__note svg{margin-top:2px;}
+
+  .nav__inner{padding:.6rem .9rem; gap:.5rem;}
+  .brand{gap:.5rem;}
+  .brand__mark{width:36px;}
+  .brand__name{font-size:1.25rem;}
+  .nav__actions .btn--primary{
+    min-height:40px;
+    padding:.5rem .85rem;
+    font-size:.875rem;
+  }
+  .nav__toggle{width:42px; height:42px;}
 }
 
+/* Compact phones (<= 380px) */
+@media (max-width:380px){
+  .nav__inner{padding:.55rem .75rem; gap:.4rem;}
+  .brand__mark{width:32px;}
+  .brand__name{font-size:1.1rem;}
+  .nav__actions .btn--primary{
+    min-height:38px;
+    padding:.45rem .7rem;
+    font-size:.8125rem;
+  }
+  .nav__toggle{width:40px; height:40px;}
+}
